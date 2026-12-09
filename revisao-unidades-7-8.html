@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
+<title>Revisão · Unidades 7 e 8</title>
+<link rel="apple-touch-icon" sizes="180x180" href="app-icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .rv-bar { position: sticky; top: 57px; z-index: 40; background: rgba(15,17,21,0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid #2a2d36; padding: 10px 16px; }
+  .rv-bar-in { max-width: 720px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .rv-mode { border: 1.5px solid #2a2d36; background: #161821; color: #f3f4f6; border-radius: 10px; padding: 10px 4px; font-size: 13px; font-weight: 700; font-family: inherit; cursor: pointer; }
+  .rv-mode.on { border-color: #f4a261; background: rgba(244,162,97,0.16); color: #f4a261; }
+  .rv-hint { max-width: 720px; margin: 6px auto 0; font-size: 12px; color: #9ca3af; text-align: center; }
+
+  .rv-toc { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 20px; }
+  .rv-toc a { display: flex; gap: 8px; align-items: center; text-decoration: none; background: #161821; border: 1.5px solid #2a2d36; border-radius: 12px; padding: 11px 10px; color: #f3f4f6; font-size: 14px; font-weight: 600; line-height: 1.25; }
+  .rv-toc a .n { background: #2a2d36; color: #f4a261; min-width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; flex-shrink: 0; }
+  .rv-toc a.done { border-color: #65b08a; }
+  .rv-toc a.done .n { background: #65b08a; color: #0f1115; }
+  .rv-toc a.today { grid-column: 1 / -1; border-color: #f4a261; }
+
+  section[id^="s-"] { scroll-margin-top: 140px; }
+  .rv-unit { margin: 26px 0 10px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; color: #9ca3af; font-weight: 700; }
+  section .rv-ar-title { font-family: "Geeza Pro", "Noto Naskh Arabic", "Amiri", serif; direction: rtl; color: #f4a261; font-size: 22px; margin: -6px 0 10px; }
+  .rv-rule { margin: 0 0 14px; padding: 12px 14px; background: rgba(244,162,97,0.08); border-left: 3px solid #f4a261; border-radius: 8px; font-size: 15px; color: #d1d5db; }
+  .rv-rule ul { margin: 0; padding-left: 18px; }
+  .rv-rule li { margin: 4px 0; }
+  .rv-rule b { color: #f4a261; }
+  .rv-h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.07em; color: #9ca3af; font-weight: 700; margin: 18px 0 8px; }
+
+  .rv-tables { display: grid; gap: 12px; }
+  .rv-table { width: 100%; border-collapse: collapse; background: #0f1115; border: 1px solid #2a2d36; border-radius: 10px; overflow: hidden; }
+  .rv-table caption { text-align: left; font-weight: 700; font-size: 15px; padding: 0 0 6px; color: #fff; }
+  .rv-table caption .ar { font-family: "Geeza Pro", "Noto Naskh Arabic", serif; color: #f4a261; margin-left: 6px; }
+  .rv-table td { padding: 7px 10px; border-top: 1px solid #22252e; font-size: 14px; vertical-align: middle; }
+  .rv-table td.p { color: #9ca3af; width: 26%; font-size: 13px; }
+  .rv-table td.a { font-family: "Geeza Pro", "Noto Naskh Arabic", "Amiri", serif; font-size: 20px; direction: rtl; text-align: right; color: #fff; }
+  .rv-table td.z { color: #f4a261; font-style: italic; }
+
+  .rv-vocab { display: grid; gap: 6px; }
+  .rv-v { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: center; background: #0f1115; border: 1px solid #22252e; border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+  .rv-v .pt { font-size: 14px; color: #d1d5db; }
+  .rv-v .ar { font-family: "Geeza Pro", "Noto Naskh Arabic", serif; direction: rtl; font-size: 19px; color: #fff; grid-row: span 2; text-align: right; }
+  .rv-v .azi { font-size: 13px; color: #f4a261; font-style: italic; }
+
+  .rv-ex { display: grid; gap: 10px; }
+  .rv-e { background: #0f1115; border: 1px solid #22252e; border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+  .rv-e .pt { font-size: 15px; color: #d1d5db; }
+  .rv-e .ar { font-family: "Geeza Pro", "Noto Naskh Arabic", "Amiri", serif; font-size: 22px; direction: rtl; text-align: right; line-height: 1.7; color: #fff; margin-top: 6px; }
+  .rv-e .azi { font-size: 14px; color: #f4a261; font-style: italic; margin-top: 2px; }
+  .rv-e .row { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; gap: 8px; }
+  .rv-e .src { font-size: 11px; color: #6b7280; }
+  .rv-say { border: 1px solid #2a2d36; background: #161821; color: #f3f4f6; border-radius: 8px; padding: 6px 10px; font-size: 13px; font-family: inherit; cursor: pointer; }
+
+  /* modos de estudo */
+  body.hide-ar .rv-e:not(.open) .ar, body.hide-ar .rv-e:not(.open) .azi,
+  body.hide-ar .rv-v:not(.open) .ar, body.hide-ar .rv-v:not(.open) .azi,
+  body.hide-pt .rv-e:not(.open) .pt, body.hide-pt .rv-v:not(.open) .pt { filter: blur(7px); opacity: 0.5; user-select: none; }
+  body.hide-ar .rv-table:not(.open) td.a, body.hide-ar .rv-table:not(.open) td.z { filter: blur(7px); opacity: 0.5; }
+  .rv-table { cursor: pointer; }
+
+  .rv-more { display: block; width: 100%; margin-top: 10px; padding: 11px; border-radius: 10px; border: 1.5px dashed #2a2d36; background: transparent; color: #f4a261; font-weight: 700; font-size: 14px; font-family: inherit; cursor: pointer; }
+  .rv-done { display: block; width: 100%; margin-top: 16px; padding: 14px; border-radius: 12px; border: 2px solid #65b08a; background: rgba(101,176,138,0.1); color: #8fd6b0; font-weight: 800; font-size: 16px; font-family: inherit; cursor: pointer; }
+  .rv-done small { display: block; font-weight: 500; font-size: 12px; opacity: 0.8; margin-top: 2px; }
+  .rv-text { display: grid; gap: 8px; }
+  .rv-top { display: block; text-align: center; margin: 10px 0 0; font-size: 13px; color: #9ca3af; text-decoration: none; }
+  details.rv-det summary { cursor: pointer; color: #f4a261; font-weight: 700; font-size: 14px; padding: 6px 0; }
+
+  @media (prefers-color-scheme: light) {
+    .rv-bar { background: rgba(250,250,247,0.94); border-bottom-color: #e5e3dc; }
+    .rv-mode, .rv-toc a, .rv-say { background: #fff; border-color: #e5e3dc; color: #1f2230; }
+    .rv-mode.on { color: #c1440e; border-color: #c1440e; background: #fdf0e6; }
+    .rv-table, .rv-v, .rv-e { background: #fafaf7; border-color: #e5e3dc; }
+    .rv-table caption, .rv-table td.a, .rv-v .ar, .rv-e .ar { color: #1f2230; }
+    .rv-table td { border-top-color: #eeece5; }
+    .rv-rule { color: #374151; background: #fdf3ea; }
+    .rv-e .pt, .rv-v .pt { color: #374151; }
+    .rv-table td.z, .rv-v .azi, .rv-e .azi, .rv-rule b, section .rv-ar-title, .rv-toc a .n, .rv-more, details.rv-det summary { color: #c1440e; }
+    .rv-toc a .n { background: #f5f3eb; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-row">
+    <a class="head-back" href="index.html">← Início</a>
+    <h1 class="head-title">Revisão · Unidades 7 e 8</h1>
+  </div>
+</header>
+
+<div class="rv-bar">
+  <div class="rv-bar-in">
+    <button class="rv-mode on" data-mode="all">👁 Ver tudo</button>
+    <button class="rv-mode" data-mode="hide-ar">🙈 Esconder árabe</button>
+    <button class="rv-mode" data-mode="hide-pt">🙈 Esconder PT</button>
+  </div>
+  <div class="rv-hint" id="modeHint">Leia tudo com calma. Toque em 🔊 para ouvir.</div>
+</div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div class="hero-tag">Apostila 2 · pp.1–37 · Aulas 78–100</div>
+    <h1>Revisão do módulo</h1>
+    <div class="ar">مُراجعة</div>
+    <div class="pt-sub" id="heroStats">—</div>
+    <div class="intro">Não é quiz: é para <em>ler, reler e repetir</em>. Cada tópico tem a regra, a tabela e frases das aulas. Para se testar, use <em>Esconder árabe</em> e tente dizer a frase antes de tocar nela. No fim de cada tópico, marque <em>✓ Li este tópico</em>.</div>
+  </div>
+
+  <nav class="rv-toc" id="toc"></nav>
+  <div id="sections"></div>
+
+</div>
+
+<script src="bank.js"></script>
+<script>
+(function () {
+  const B = window.BANK || (typeof BANK !== "undefined" ? BANK : null);
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const PERS = ["Eu", "Você (m)", "Você (f)", "Ele", "Ela", "Nós", "Vocês", "Eles"];
+  const VPERS = ["Eu", "Você (m)", "Você (f)", "Ele", "Ela", "Nós", "Vocês", "Eles/Elas"];
+
+  // Frases do módulo: Apostila 2, ou aulas a partir da 78 (2026-08-21), quando a Unidade 7 começou.
+  function inModule(src) {
+    src = String(src || "");
+    if (/Apostila 2/i.test(src)) return true;
+    const d = src.match(/^(\d{4}-\d{2}-\d{2})/); if (d) return d[1] >= "2026-08-21";
+    const a = src.match(/aula-?(\d+)/i); if (a) return +a[1] >= 78;
+    return false;
+  }
+  const byId = (arr, ids) => ids.map(id => (B[arr] || []).find(x => x.id === id)).filter(Boolean);
+  function pickEsc(re, cap, opts) {
+    opts = opts || {};
+    const r = new RegExp(re, "i");
+    const all = B.escrita.filter(e => r.test(e.arabizi) && e.pt.length <= 120 && (!opts.not || !new RegExp(opts.not, "i").test(e.arabizi)));
+    const mod = all.filter(e => inModule(e.src));
+    const rest = all.filter(e => !inModule(e.src));
+    return { show: mod.concat(rest).slice(0, cap), extra: mod.concat(rest).slice(cap, cap + 12) };
+  }
+  function pickVoc(re, arrs) {
+    const r = new RegExp(re, "i"); const out = [];
+    for (const a of (arrs || ["vocab", "perguntas"])) for (const v of (B[a] || [])) if (r.test(v.arabizi) || r.test(v.id)) out.push(v);
+    return out;
+  }
+
+  // ───────── conteúdo do módulo (regras em PT resumidas da Apostila 2; árabe sempre vem do bank.js) ─────────
+  const S = [
+    { key: "hoje", unit: "Aula de hoje", title: "Frases da Aula 100 (revisão)", ar: "الدَرس النهاردة",
+      rule: ["A aula de hoje juntou tudo do módulo: <b>عَند</b> (ter), <b>لِوَحد</b> (sozinho), <b>مِن غير</b> (sem), <b>مَعَ</b> (com), <b>نِفس</b> (vontade), <b>بَقال</b> (faz tempo) e os modais.", "Leia em voz alta, depois esconda o árabe e repita."],
+      esc: { src: "aula-100", cap: 40 } },
+
+    { key: "poss", unit: "Unidade 7", title: "Pronomes possessivos (sufixos)", ar: "بيتي · ساعتي · مفاتيحي",
+      rule: ["O possessivo é um <b>sufixo</b> colado no fim do substantivo.",
+             "Masculino, plural ou feminino sem ة → sufixo direto: <b>-y</b> (meu) · <b>-o</b> (dele) · <b>-ha</b> (dela) · <b>-ak</b> (seu, m) · <b>-ek</b> (sua, f) · <b>-na</b> (nosso) · <b>-ku</b> (de vocês) · <b>-hom</b> (deles).",
+             "Feminino com <b>ة</b>: a ة vira <b>ت</b> antes do sufixo → <b>-ty · -to · -etha · -tak · -tek · -etna · -etku · -ethom</b>.",
+             "Só nas palavras femininas entra um <b>e</b> (kasra) antes dos sufixos de ela / nós / vocês / eles: sa3<b>e</b>tha, sa3<b>e</b>tna."],
+      poss: ["poss-casa", "poss-filhos", "poss-filha", "poss-mafati7", "poss-relogio", "poss-carteira", "poss-oculos", "poss-moshkela"],
+      esc: { re: "\\b(beity|beito|beitha|beitak|beitek|beitna|beitku|beithom|aulady|auladna|auladha|benty|bento|bentaha|sa3ty|sa3to|nadarty|ma7fazty|ma7faztak|mafati7|moshkelt|moshkelet|o5ty|3arabeyty)\\b", cap: 8 } },
+
+    { key: "familia", unit: "Unidade 7", title: "A família", ar: "العيلة",
+      rule: ["Família = <b>3ela</b>; família núcleo = <b>osra</b>.", "Primos e sobrinhos se dizem «filho/filha de…»: <b>ebn 3amy</b> (primo, filho do tio paterno), <b>bent o5ty</b> (sobrinha, filha da irmã).", "Tio/tia paternos = <b>3am / 3ama</b>; maternos = <b>5al / 5ala</b>."],
+      vocArr: "familia",
+      esc: { re: "\\b(ebn|ebno|ebnaha|bent|merato|meraty|gozha|gozy|gedo|gedy|teta|3amy|3amo|3amaha|5aly|5alty|5alto|e5uaty|e5uaty|7afid|aulad 3amy)\\b", cap: 8 } },
+
+    { key: "irreg", unit: "Unidade 7", title: "Possessivos irregulares: pai, irmão, sogro", ar: "بابايا · أخويا · حَمايا",
+      rule: ["Com <b>بابا</b>, <b>أخ</b> e <b>حَما</b> o sufixo muda: «meu» é <b>-ya</b> (babaya, a5uya, 7amaya) e «dele» é <b>-h</b> (babah, a5uh, 7amah).", "O resto segue o padrão: -ha, -k, -ky, -na, -ku, -hom (a5u-ha, a5u-k…)."],
+      poss: ["poss-pai", "poss-irmao", "poss-sogro"],
+      esc: { re: "\\b(babaya|babah|babaha|babak|babana|a5uya|a5uh|a5uha|a5uk|a5una|7amaya|7amah|7amaha|7amak)\\b", cap: 6 } },
+
+    { key: "neg", unit: "Unidade 7", title: "Negativo com ما…ش", ar: "ما…ش",
+      rule: ["Verbo no presente: abraça o verbo com <b>ma-</b> … <b>-sh</b> (o «sanduíche»): <b>Ana maba7ebsh</b> akol gebna = eu não gosto de comer queijo.", "No presente também dá para usar <b>mesh</b>: ana mesh ba7eb…", "<b>Não</b> se usa ما…ش no futuro (هَـ) nem com 3aeiz / mei7tag / saken etc. — aí é <b>mesh</b>: ana mesh 3aeiz, ana mesh hasafer.", "Dentro do sanduíche o som pode mudar (u→o, i→e, b→p, g→k), mas a escrita árabe é a mesma."],
+      esc: { re: "\\bma(ba|be|bi|bt|bn)[a-z0-9]*sh\\b", cap: 8 } },
+
+    { key: "3and", unit: "Unidade 7", title: "Ter: عَند + sufixo", ar: "عَندي · ماعَنديش",
+      rule: ["«Ter» é <b>3and</b> + sufixo: 3andy, 3ando, 3andaha, 3andak, 3andek, 3andena, 3andoku, 3andohom.", "Negativo: <b>ma</b> + 3and + sufixo + <b>sh</b>: ma3andish, ma3andush, ma3andenash…", "Passado: <b>kan</b> + 3and (kan 3andi = eu tinha). Futuro: <b>haykun</b> + 3and (haikun 3andi = vou ter) — kan e haykun não mudam.", "<b>ma3ak</b> = está com você agora (consigo) · <b>3andak</b> = você possui."],
+      poss: ["poss-3and", "poss-3and-neg", "poss-kan-3and", "poss-haikun-3and"],
+      esc: { re: "\\b(ma)?3and(y|o|aha|ak|ek|ena|oku|ku|ohom|ish|ush|ehash|ahash|aksh|ekish|enash|okush|ohomsh)\\b", cap: 10 } },
+
+    { key: "leua7d", unit: "Unidade 7", title: "Sozinho: لِوَحد + sufixo", ar: "لِوَحدي",
+      rule: ["<b>leua7d</b> + sufixo: leua7dy (eu sozinho), leua7do, leua7daha, leua7dak, leua7dek, leua7dena, leua7doku, leua7dohom.", "Concorda com a pessoa, não com o verbo: <b>Entu hatru7u … leua7doku?</b>"],
+      poss: ["poss-leua7d"],
+      esc: { re: "le(u|w)a7d", cap: 8 } },
+
+    { key: "8eir", unit: "Unidade 7", title: "Sem: مِن غير + sufixo", ar: "مِن غيري",
+      rule: ["<b>men 8eir</b> + sufixo = sem (alguém): men 8ery (sem mim), men 8ero, men 8erha, men 8erak, men 8erek, men 8erna, men 8erku, men 8erhom.", "Com substantivo, sem sufixo: <b>men 8eir gozha</b> = sem o marido dela."],
+      poss: ["poss-men-8eir"],
+      esc: { re: "men (8|gh)e", cap: 8 } },
+
+    { key: "ma3a", unit: "Unidade 7", title: "Com: مَعَ + sufixo", ar: "مَعايا",
+      rule: ["<b>ma3a</b> + sufixo: ma3aya (comigo), ma3ah, ma3aha, ma3ak, ma3aky, ma3ana, ma3aku, ma3ahom.", "Também quer dizer «ter consigo agora»: <b>Ana mesh ma3aya felus</b> = não estou com dinheiro."],
+      poss: ["poss-ma3a"],
+      esc: { re: "\\bma3a(ya|h|ha|k|ky|ki|na|ku|hom)\\b", cap: 8 } },
+
+    { key: "nefs", unit: "Unidade 7", title: "Ter vontade de: نِفس + sufixo", ar: "نِفسي",
+      rule: ["<b>nefsy</b> + verbo = estou com vontade de / queria muito: <b>Ana nefsy aru7 el ba7r</b>.", "Sufixos: nefsy, nefso, nefsaha, nefsak, nefsek, nefsena, nefsoku, nefsohom.", "Com substantivo usa <b>fi</b>: <b>Ana nefsi fi pizza</b>."],
+      poss: ["poss-nefs"],
+      esc: { re: "\\bnefs(y|i|o|aha|ak|ek|ena|oku|ohom)\\b", cap: 8 } },
+
+    { key: "wara", unit: "Unidade 7", title: "laken, wara, gamb, odam + pronome-objeto", ar: "وَرايا · جَنبي · قُدامي",
+      rule: ["As mesmas terminações vão em <b>laken</b> (mas), <b>wara</b> (atrás), <b>gamb</b> (ao lado), <b>odam</b> (em frente): gamby, odamak, warana…", "<b>waraya sho8l</b> = tenho coisas a fazer (lit. «atrás de mim»).", "No verbo, o sufixo vira objeto: <b>howa bei7ebeny</b> (ele me ama), bei7ebo, bei7ebaha… · <b>ana 3aeiza azuro</b> (quero visitá-lo)."],
+      poss: ["poss-laken", "poss-wara", "poss-gamb", "poss-odam", "poss-bei7eb-objeto"],
+      esc: { re: "\\b(waraya|warah|waraha|warak|gamby|gambo|gambaha|gambak|gambek|odamy|odamo|odamak|lakeny|lakeno|lakenaha|bei7ebeny|azuro|azurha)\\b", cap: 8 } },
+
+    { key: "ba2al", unit: "Unidade 7", title: "Faz (tempo) que…: بَقال + sufixo", ar: "بَقالي",
+      rule: ["Estrutura: <b>ba2aly + tempo + verbo</b>: <b>Ba2aly sana bazaker 3arabi</b> = faz um ano que estudo árabe.", "Sufixos: ba2aly, ba2alo, ba2alha, ba2alak, ba2alek, ba2alna, ba2alku, ba2alhom.", "Pergunta: <b>ba2alak 2ad eh…?</b> (faz quanto tempo?). «Faz muito tempo» = <b>ba2aly ketir</b>.", "Com o clima também: <b>eldonya betmatar ba2alha sa3tein</b> = está chovendo há duas horas."],
+      poss: ["poss-ba2al"],
+      esc: { re: "\\bba2al", cap: 10 } },
+
+    { key: "verbos8", unit: "Unidade 8", title: "Verbos novos: tentar, ajudar, encontrar, dizer, ver, ligar", ar: "حاوِل · ساعِد · قابِل · قال · شاف · اتصل بـ",
+      rule: ["Todos no presente com <b>ba- / bet- / bei- / ben-</b>.", "<b>Ligar para</b> = batessel <b>be</b> + pessoa: batessel be Ali. Com pronome: <b>beya</b> (para mim), bih, biha, bik, biky, bina, biku, bihom.", "Depois de outro verbo (3aeiz, lazem, momken…) o verbo vem sem b-: <b>lazem te7auel</b>, <b>momken tesa3edny</b>."],
+      verbs: ["verbo-7awel", "verbo-sa3ed", "verbo-2abel", "verbo-2al", "verbo-shaf", "verbo-etessel"],
+      poss: ["poss-bi"],
+      escMulti: [["\\b(ba|be|bei|bet|ben|te|ne|ha|han|a)7a(w|u)", 3], ["sa3(e)?d", 3], ["2ab(e)?l", 3], ["\\b(ba|bei|bet|ben|a|te|ha)2ul", 3], ["shuf", 3], ["tess?el|tessl", 3]] },
+
+    { key: "modais", unit: "Unidade 8", title: "Modais: momken, yemken, lazem, darury, el mafrud", ar: "مُمكِن · لازِم · المَفروض",
+      rule: ["<b>momken</b> = talvez (futuro incerto) e também «pode…?» para pedidos.", "<b>yemken · gayez · e7temal</b> = talvez.", "<b>lazem</b> = tem que · <b>darury</b> = é necessário · <b>el mafrud</b> = deveria.", "Depois deles o verbo vem <b>sem b-</b>: lazem <b>te</b>7auel, momken <b>a</b>2dar?, el mafrud <b>te</b>sa3du."],
+      vocRe: "^(momken|yemken|gayez|e7temal|lazem|darury|el mafrud)$",
+      escMulti: [["\\bmomken\\b", 3], ["\\byemken\\b", 2], ["\\bgayez\\b", 2], ["\\be7temal\\b", 2], ["\\blazem\\b", 3], ["\\bdarury\\b", 2], ["mafrud", 3]] },
+
+    { key: "expr", unit: "Unidade 8", title: "É impossível / importante / difícil / fácil / proibido / permitido", ar: "مُستَحيل · مُهِم · صَعب · سَهل · مَمنوع · مَسموح",
+      rule: ["Expressão + verbo sem b-: <b>Mosta7il Karim ye3mel kol da!</b> = é impossível o Karim fazer tudo isso.", "<b>mamnu3</b> = é proibido · <b>masmu7</b> = é permitido (no quadro de hoje estava escrito مَسموع; o certo é <b>مَسموح</b>)."],
+      vocRe: "^(mosta7il|mohem|sa3b|sahl|mamnu3|masmu7)$",
+      escMulti: [["mosta7il", 2], ["\\bmohem", 2], ["\\bsa3b\\b", 2], ["\\bsahl", 2], ["mamnu3", 2], ["masmu7", 2]] },
+
+    { key: "2dar", unit: "Unidade 8", title: "Conseguir: قِدِر", ar: "بَقدَر · مِش هَقدَر",
+      rule: ["Presente: <b>ba2dar, bei2dar, bete2dar, bet2dar, bet2dary, ben2dar, bete2daru, bei2daru</b>.", "Depois de outro verbo ou expressão, sem b-: <b>a2dar, te2dar, ne2dar</b> (momken a2dar?).", "Negativo: <b>ma2darsh</b>, maye2darsh, mate2darsh… · futuro negativo: <b>mesh ha2dar</b>."],
+      verbs: ["verbo-2dar"],
+      esc: { re: "2dar", cap: 8 } },
+
+    { key: "yenfa3", unit: "Unidade 8", title: "Dá / não dá: ينفَع · ماينفَعش", ar: "ماينفَعش",
+      rule: ["Usado para regras, leis, costumes: <b>Mayenfa3sh teshrab elshay da</b> = não pode beber este chá.", "<b>yenfa3?</b> = pode? dá para…?"],
+      vocRe: "^(yenfa3|mayenfa3sh)$",
+      esc: { re: "yenfa3", cap: 8 } },
+
+    { key: "clima", unit: "Unidade 8", title: "Clima, estações e temperatura", ar: "الجَو عامِل ايه؟",
+      rule: ["<b>El gau 3amel eh?</b> = como está o tempo?", "<b>el donya / el gau</b> + bard (frio), 7ar (calor), shams (sol), dafya/dafy (ameno), me8ayema/me8ayem (nublado).", "Chuva: <b>el donya betmatar</b> (está chovendo) · hatmatar (vai chover) · kanet betmatar (estava chovendo) · mataret (choveu).", "Pessoa: <b>7arran / bardan</b> (com calor / com frio). Coisa: <b>so5n</b> (quente), <b>sa2e3</b> (gelado), <b>bared</b> (frio)."],
+      vocRe: "(clima-|^voc-tempo-(rabi3|5arif|sheta)$|^voc-outros-seif$|^voc-outros-el7ar$|7arran|bardan|so5n|sa2e3|^voc-adjetivos-bared$|shamseya|^voc-outros-matar$|gamed)",
+      escMulti: [["el ?donya", 5], ["el ?gau", 3], ["(bardan|7arran|7aran|so5n|sa23a|sa2e3|bared|barda)", 4], ["el ?(seif|sheta|rabi3|5arif)", 2]] },
+
+    { key: "yigi", unit: "Unidade 8", title: "Vir: ييجي", ar: "باجي · بتيجي",
+      rule: ["Irregular: <b>Ana bagui</b>, enta betigui, howa beiigui… · futuro <b>hagui / hategy</b>.", "<b>Te7eb tegy ma3ana?</b> = quer vir com a gente?"],
+      verbs: ["verbo-yigi"],
+      esc: { re: "\\b(bagui|bagi|betigui|beiigui|benigui|betigu|hagui|hategy|hayegu|tegy|agy)\\b", cap: 8 } },
+
+    { key: "dia", unit: "Unidade 8", title: "Expressões do dia a dia", ar: "حَصَل ايه؟ · ولا حاجة",
+      rule: ["<b>7asal eh? / eh elly 7asal? / malak?</b> = o que aconteceu?", "<b>wala 7aga</b> = nada · <b>7asal 5eir</b> = tudo bem, não foi nada.", "<b>Ana mabsut awi en…</b> = estou muito feliz que… · <b>ma5adtesh baly</b> = não percebi."],
+      vocRe: "^(7asal eh\\?|eh elly 7asal\\?|wala 7aga|7asal 5eir|ana mabsut awi en|ma5adtesh baly.*|mafish moshkela|Malak\\? / Malek\\?|ezayak\\?|ezayek\\?)$",
+      esc: { re: "(7asal|malak|malek|mabsut awi en|ma5adtesh|wala 7aga)", cap: 8 } },
+
+    { key: "textos", unit: "Leituras", title: "Textos e diálogos do módulo", ar: "نُصوص",
+      rule: ["Leia o texto inteiro em árabe primeiro, depois confira o português.", "Releia em voz alta até sair sem travar."],
+      leit: ["lei-38-ehab-apresenta-a-familia-apostila2", "lei-39-ramy-quer-aprender-a-dirigir-apostila2", "lei-40-amir-e-samy-viagem-hurghada-apostila2", "lei-30-dialogo-mona-esta-chateada", "lei-41-amira-e-zeinab-ir-ao-medico-apostila2", "lei-33-heba-nao-sai-de-casa-ha-muito-tempo", "lei-42-ali-liga-para-ramy-apostila2", "lei-43-o-gerente-e-o-secretario-apostila2", "lei-45-salwa-e-rania-apostila2", "lei-46-carta-para-john-apostila2"] },
+  ];
+
+  // ───────── render ─────────
+  const today = new Date().toISOString().slice(0, 10);
+  const done = store.get("rev78.done", {});
+  function exCard(e) {
+    return `<div class="rv-e" data-ar="${esc(e.ar)}"><div class="pt">${esc(e.pt)}</div><div class="ar">${esc(e.ar)}</div><div class="azi">${esc(e.arabizi)}</div><div class="row"><span class="src">${esc(e.src || "")}</span><button class="rv-say" type="button">🔊 Ouvir</button></div></div>`;
+  }
+  function vocCard(v) {
+    return `<div class="rv-v" data-ar="${esc(v.ar)}"><div class="pt">${esc(v.pt)}</div><div class="ar">${esc(v.ar)}</div><div class="azi">${esc(v.arabizi)}</div></div>`;
+  }
+  function possTable(p) {
+    return `<table class="rv-table"><caption>${esc(p.pt)}<span class="ar">${esc(p.ar)}</span></caption>${PERS.map(k => p.forms[k] ? `<tr><td class="p">${k}</td><td class="a">${esc(p.forms[k].ar)}</td><td class="z">${esc(p.forms[k].arabizi)}</td></tr>` : "").join("")}</table>`;
+  }
+  function verbTable(v) {
+    return `<table class="rv-table"><caption>${esc(v.pt)}<span class="ar">${esc(v.ar)}</span></caption>${VPERS.map(k => v.conj[k] ? `<tr><td class="p">${k}</td><td class="a">${esc(v.conj[k].ar)}</td><td class="z">${esc(v.conj[k].arabizi)}</td></tr>` : "").join("")}</table>`;
+  }
+  function exBlock(list, extra) {
+    let h = `<div class="rv-ex">${list.map(exCard).join("")}</div>`;
+    if (extra && extra.length) h += `<div class="rv-ex rv-extra" hidden style="margin-top:10px">${extra.map(exCard).join("")}</div><button class="rv-more" type="button">＋ Mais ${extra.length} frases</button>`;
+    return h;
+  }
+
+  let nEx = 0, html = "", toc = "", lastUnit = "";
+  S.forEach((s, i) => {
+    const num = i === 0 ? "★" : i;
+    let body = `<div class="rv-rule"><ul>${s.rule.map(r => `<li>${r}</li>`).join("")}</ul></div>`;
+    const tabs = [].concat(byId("possessivos", s.poss || []).map(possTable), byId("verbos", s.verbs || []).map(verbTable));
+    if (tabs.length) body += `<div class="rv-h3">Tabela${tabs.length > 1 ? "s" : ""}</div><div class="rv-tables">${tabs.join("")}</div>`;
+    if (s.vocArr) body += `<details class="rv-det"><summary>Vocabulário da família (${B[s.vocArr].length})</summary><div class="rv-vocab">${B[s.vocArr].map(vocCard).join("")}</div></details>`;
+    if (s.vocRe) { const vv = pickVoc(s.vocRe); if (vv.length) body += `<div class="rv-h3">Palavras</div><div class="rv-vocab">${vv.map(vocCard).join("")}</div>`; }
+    let ex = [], extra = [];
+    if (s.esc && s.esc.src) ex = B.escrita.filter(e => e.src === s.esc.src).slice(0, s.esc.cap);
+    else if (s.esc) { const r = pickEsc(s.esc.re, s.esc.cap, s.esc); ex = r.show; extra = r.extra; }
+    if (s.escMulti) { const seen = new Set(); for (const [re, cap] of s.escMulti) { const r = pickEsc(re, cap + 4); let k = 0; for (const e of r.show) { if (seen.has(e.id)) continue; if (k < cap) { ex.push(e); k++; } else extra.push(e); seen.add(e.id); } } extra = extra.slice(0, 12); }
+    if (ex.length) { body += `<div class="rv-h3">Frases (${ex.length})</div>` + exBlock(ex, extra); nEx += ex.length + extra.length; }
+    if (s.leit) for (const l of byId("leitura", s.leit)) { body += `<div class="rv-h3">${esc(l.title)}</div><div class="rv-text">${l.items.map(it => exCard(Object.assign({ src: "" }, it))).join("")}</div>`; nEx += l.items.length; }
+    const d = done[s.key];
+    body += `<button class="rv-done" type="button" data-key="${s.key}">✓ Li este tópico<small>${d ? `lido ${d.n}× · última vez ${d.last}` : "ainda não marcado"}</small></button><a class="rv-top" href="#toc">↑ voltar ao índice</a>`;
+    if (s.unit !== lastUnit) { html += `<div class="rv-unit">${esc(s.unit)}</div>`; lastUnit = s.unit; }
+    html += `<section id="s-${s.key}"><h2><span class="num">${num}</span>${esc(s.title)}</h2><div class="rv-ar-title">${esc(s.ar)}</div>${body}</section>`;
+    toc += `<a href="#s-${s.key}" data-key="${s.key}" class="${i === 0 ? "today" : ""}${d ? " done" : ""}"><span class="n">${num}</span>${esc(s.title)}</a>`;
+  });
+  $("#sections").innerHTML = html;
+  $("#toc").innerHTML = toc;
+  const nDone = () => S.filter(s => done[s.key]).length;
+  const stats = () => { $("#heroStats").textContent = `${S.length} tópicos · ${nEx} frases e falas · ${nDone()} de ${S.length} tópicos lidos`; };
+  stats();
+
+  // ───────── interação ─────────
+  const hints = { all: "Leia tudo com calma. Toque em 🔊 para ouvir.", "hide-ar": "Leia o português, diga em árabe, depois toque para conferir.", "hide-pt": "Leia o árabe, traduza, depois toque para conferir." };
+  function setMode(m) {
+    document.body.classList.remove("hide-ar", "hide-pt");
+    if (m !== "all") document.body.classList.add(m);
+    document.querySelectorAll(".rv-mode").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    document.querySelectorAll(".open").forEach(x => x.classList.remove("open"));
+    $("#modeHint").textContent = hints[m];
+    store.set("rev78.mode", m);
+  }
+  document.querySelectorAll(".rv-mode").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+  setMode(store.get("rev78.mode", "all"));
+
+  let voice = null;
+  function pickVoice() {
+    if (!("speechSynthesis" in window)) return;
+    const vs = speechSynthesis.getVoices();
+    voice = vs.find(v => /^ar[-_]EG/i.test(v.lang)) || vs.find(v => /^ar/i.test(v.lang)) || null;
+  }
+  if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+  function say(text) {
+    if (!("speechSynthesis" in window)) { alert("Este navegador não tem voz."); return; }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text.replace(/\(.*?\)/g, ""));
+    u.lang = voice ? voice.lang : "ar-EG"; if (voice) u.voice = voice; u.rate = 0.8;
+    speechSynthesis.speak(u);
+  }
+
+  document.addEventListener("click", ev => {
+    const t = ev.target;
+    if (t.closest(".rv-say")) { ev.stopPropagation(); say(t.closest(".rv-e").dataset.ar); return; }
+    if (t.closest(".rv-more")) { const b = t.closest(".rv-more"); const box = b.previousElementSibling; box.hidden = !box.hidden; b.textContent = box.hidden ? `＋ Mais ${box.children.length} frases` : "− Mostrar menos"; return; }
+    const dn = t.closest(".rv-done");
+    if (dn) {
+      const k = dn.dataset.key; const d = done[k] || { n: 0 };
+      done[k] = { n: d.n + 1, last: today }; store.set("rev78.done", done);
+      dn.querySelector("small").textContent = `lido ${done[k].n}× · última vez ${today}`;
+      const a = document.querySelector(`.rv-toc a[data-key="${k}"]`); if (a) a.classList.add("done");
+      stats(); return;
+    }
+    const card = t.closest(".rv-e, .rv-v, .rv-table");
+    if (card && (document.body.classList.contains("hide-ar") || document.body.classList.contains("hide-pt"))) card.classList.toggle("open");
+  });
+})();
+</script>
+<script src="search.js"></script>
+</body>
+</html>

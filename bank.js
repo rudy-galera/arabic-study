@@ -6,8 +6,8 @@
 // Atualizado pelo skill /arabic-class-update.
 // ─────────────────────────────────────────────────────────────────────
 const BANK = {
- "version": "2026-11-27",
- "baseadoEm": "Aulas até 99 (2026-11-27) · Apostila nível básico · Apostila 2 pp.1-36 · cards do site",
+ "version": "2026-12-09",
+ "baseadoEm": "Aulas até 100 (2026-12-09) · Apostila nível básico · Apostila 2 pp.1-37 (Unidades 7-8 completas) · cards do site",
  "numeros": [
   {
    "id": "num-sefr",
@@ -11122,6 +11122,54 @@ const BANK = {
    "pt": "querido (em carta: صَديقي العَزيز)",
    "ar": "العَزيز",
    "arabizi": "el 3aziz"
+  },
+  {
+   "id": "voc-outros-wala-7aga",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "nada",
+   "ar": "ولا حاجة",
+   "arabizi": "wala 7aga"
+  },
+  {
+   "id": "voc-outros-eh-elly-7asal",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "o que é que aconteceu? (= مالَك؟)",
+   "ar": "ايه اللي حَصَل؟",
+   "arabizi": "eh elly 7asal?"
+  },
+  {
+   "id": "voc-outros-7asal-5eir",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "tudo bem / não foi nada (resposta a «o que aconteceu?»)",
+   "ar": "حَصَل خير",
+   "arabizi": "7asal 5eir"
+  },
+  {
+   "id": "voc-outros-mafati7",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "chaves",
+   "ar": "مفاتيح",
+   "arabizi": "mafati7"
+  },
+  {
+   "id": "voc-tempo-leilet",
+   "cat": "tempo",
+   "catLabel": "Tempo",
+   "pt": "véspera (lit. «a noite de»)",
+   "ar": "ليلة",
+   "arabizi": "leilet"
+  },
+  {
+   "id": "voc-tempo-leilet-elkrismas",
+   "cat": "tempo",
+   "catLabel": "Tempo",
+   "pt": "véspera de Natal",
+   "ar": "ليلة الكريسماس",
+   "arabizi": "leilet elkrismas"
   }
  ],
  "familia": [
@@ -12938,6 +12986,86 @@ const BANK = {
     "Eles": {
      "ar": "هو بيحِبهُم",
      "arabizi": "howa bei7ebohom"
+    }
+   }
+  },
+  {
+   "id": "poss-mafati7",
+   "pt": "Chaves (plural — sufixo direto)",
+   "ar": "مفاتيح",
+   "src": "aula-100 (2026-12-09)",
+   "forms": {
+    "Eu": {
+     "ar": "مفاتيحي",
+     "arabizi": "mafati7y"
+    },
+    "Ele": {
+     "ar": "مفاتيحُه",
+     "arabizi": "mafati7o"
+    },
+    "Ela": {
+     "ar": "مفاتيحها",
+     "arabizi": "mafati7ha"
+    },
+    "Você (m)": {
+     "ar": "مفاتيحَك",
+     "arabizi": "mafati7ak"
+    },
+    "Você (f)": {
+     "ar": "مفاتيحِك",
+     "arabizi": "mafati7ek"
+    },
+    "Nós": {
+     "ar": "مفاتيحنا",
+     "arabizi": "mafati7na"
+    },
+    "Vocês": {
+     "ar": "مفاتيحكوا",
+     "arabizi": "mafati7ku"
+    },
+    "Eles": {
+     "ar": "مفاتيحهُم",
+     "arabizi": "mafati7hom"
+    }
+   }
+  },
+  {
+   "id": "poss-moshkela",
+   "pt": "Problema (feminino — ة vira ت)",
+   "ar": "مُشكلة",
+   "src": "aula-100 (2026-12-09)",
+   "forms": {
+    "Eu": {
+     "ar": "مُشكلتي",
+     "arabizi": "moshkelty"
+    },
+    "Ele": {
+     "ar": "مُشكِلتُه",
+     "arabizi": "moshkelto"
+    },
+    "Ela": {
+     "ar": "مُشكِلِتها",
+     "arabizi": "moshkeletha"
+    },
+    "Você (m)": {
+     "ar": "مُشكِلتَك",
+     "arabizi": "moshkeltak"
+    },
+    "Você (f)": {
+     "ar": "مُشكِلتِك",
+     "arabizi": "moshkeltek"
+    },
+    "Nós": {
+     "ar": "مُشكِلِتنا",
+     "arabizi": "moshkeletna"
+    },
+    "Vocês": {
+     "ar": "مُشكِلِتكوا",
+     "arabizi": "moshkeletku"
+    },
+    "Eles": {
+     "ar": "مُشكِلِتهُم",
+     "arabizi": "moshkelethom"
     }
    }
   }
@@ -17261,6 +17389,160 @@ const BANK = {
    "ar": "أنا مبسوط أوي إننا هَنسافِر.",
    "arabizi": "Ana mabsut awi enena hansafer.",
    "src": "aula-99"
+  },
+  {
+   "id": "esc-618-eu-nao-tenho-irmaos",
+   "pt": "Eu não tenho irmãos.",
+   "ar": "أنا ماعنديش اخوات.",
+   "arabizi": "Ana ma3andish e5uat.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-619-hossam-nao-tem-carro",
+   "pt": "Hossam não tem carro.",
+   "ar": "حُسام ماعندوش عربية.",
+   "arabizi": "Hossam ma3andush 3arabeya.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-620-nos-nao-temos-folga-esta-semana",
+   "pt": "Nós não temos folga esta semana.",
+   "ar": "احنا ماعندناش أجازة في الأسبوع ده.",
+   "arabizi": "E7na ma3andenash agaza fe elosbu3 da.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-621-voces-vao-para-o-supermercado-sozinhos",
+   "pt": "Vocês vão para o supermercado sozinhos?",
+   "ar": "انتوا هَتروحوا السوبرماركت لوحدُكوا؟",
+   "arabizi": "Entu hatru7u elsupermarket leua7doku?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-622-por-que-voce-quer-ficar-sozinho-o-que-aconteceu-m",
+   "pt": "Por que você quer ficar sozinho? O que aconteceu? (m)",
+   "ar": "انتَ عايز تُقعُد لِوَحدَك ليه؟ ايه اللي حَصَل؟",
+   "arabizi": "Enta 3aeiz to3od leua7dak leh? Eh elly 7asal?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-623-por-que-voce-quer-ficar-sozinha-o-que-aconteceu-f",
+   "pt": "Por que você quer ficar sozinha? O que aconteceu? (f)",
+   "ar": "انتي عايزة تقعدي لوحدك ليه؟ ايه اللي حصَل؟",
+   "arabizi": "Enty 3aeiza to3ody leua7dek leh? Eh elly 7asal?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-624-ela-nao-gosta-de-viajar-sem-o-marido-dela",
+   "pt": "Ela não gosta de viajar sem o marido dela.",
+   "ar": "هي مابتحِبِش تِسافِر مِن غير جوزها.",
+   "arabizi": "Heya mabet7ebesh tessafer men 8eir gozha.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-625-eu-nao-quero-almocar-sem-voce-m",
+   "pt": "Eu não quero almoçar sem você. (m)",
+   "ar": "أنا مش عايز أتغَدى مِن غيرَك.",
+   "arabizi": "Ana mesh 3aeiz at8ada men 8eirak.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-626-eu-nao-quero-almocar-sem-voce-f",
+   "pt": "Eu não quero almoçar sem você. (f)",
+   "ar": "أنا مش عايز أتغَدى مِن غيرِك.",
+   "arabizi": "Ana mesh 3aeiz at8ada men 8eirek.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-627-eu-nao-tenho-dinheiro-comigo-agora",
+   "pt": "Eu não tenho dinheiro (comigo) agora.",
+   "ar": "أنا مِش معايا فلوس دِلوقتي.",
+   "arabizi": "Ana mesh ma3aya felus delua2ty.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-628-pode-dancar-comigo-m",
+   "pt": "Pode dançar comigo? (m)",
+   "ar": "ممكن تُرقُص معايا؟",
+   "arabizi": "Momken tor2os ma3aya?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-629-pode-dancar-comigo-f",
+   "pt": "Pode dançar comigo? (f)",
+   "ar": "ممكن تُرقُصي معايا؟",
+   "arabizi": "Momken tor2osy ma3aya?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-630-eu-quero-muito-comprar-um-carro-novo-no-natal",
+   "pt": "Eu quero muito comprar um carro novo no Natal.",
+   "ar": "أنا نفسي أشتِري عربية جديدة في الكريسماس.",
+   "arabizi": "Ana nefsy ashtery 3arabeya gedida fe elkrismas.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-631-eu-quero-muito-te-ver-na-vespera-de-natal-m",
+   "pt": "Eu quero muito te ver na véspera de Natal. (m)",
+   "ar": "أنا نِفسي أشوفَك في ليلة الكريسماس.",
+   "arabizi": "Ana nefsy ashufak fe leilet elkrismas.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-632-faz-uma-semana-que-eu-nao-estudo-arabe",
+   "pt": "Faz uma semana que eu não estudo árabe.",
+   "ar": "بَقالي أُسبوع مابذاكِرش عربي.",
+   "arabizi": "Ba2aly osbu3 mabazakersh 3arabi.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-633-faz-muito-tempo-que-eu-nao-encontro-o-meu-amigo",
+   "pt": "Faz muito tempo que eu não encontro o meu amigo.",
+   "ar": "بَقالي كتير مابقابِلش صاحبي.",
+   "arabizi": "Ba2aly ketir maba2abelsh sa7by.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-634-faz-quanto-tempo-que-voce-esta-tentando-me-ligar-m",
+   "pt": "Faz quanto tempo que você está tentando me ligar? (m)",
+   "ar": "بَقالَك قَد ايه بِتحاوِل تِتِصِل بِيا؟",
+   "arabizi": "Ba2alak 2ad eh bet7auel tetessel beya?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-635-faz-quanto-tempo-que-voce-esta-tentando-me-ligar-f",
+   "pt": "Faz quanto tempo que você está tentando me ligar? (f)",
+   "ar": "بقالِك قد ايه بتحاولي تتصلي بيا؟",
+   "arabizi": "Ba2alek 2ad eh bet7auly tetessly beya?",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-636-voces-deveriam-ajudar-os-seus-amigos",
+   "pt": "Vocês deveriam ajudar os seus amigos.",
+   "ar": "انتوا المَفروض تِساعدوا أصحابكوا.",
+   "arabizi": "Entu elmafrud tesa3du as7abku.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-637-e-proibido-nadar-nesta-praia-porque-esta-chovendo-",
+   "pt": "É proibido nadar nesta praia porque está chovendo há duas horas.",
+   "ar": "مَمنوع تِعوم في البَحر ده عشان الدُنيا بِتمَطَر بَقالها ساعتين.",
+   "arabizi": "Mamnu3 te3um fe elba7r da 3ashan eldonya betmatar ba2alha sa3tein.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-638-eu-nao-vou-conseguir-ir-a-reuniao-porque-esta-muit",
+   "pt": "Eu não vou conseguir ir à reunião porque está muito frio e eu estou doente.",
+   "ar": "أنا مِش هَقدَر أروح الإجتِماع عشان الدُنيا بَرد أوي وأنا تَعبان.",
+   "arabizi": "Ana mesh ha2dar aru7 elektema3 3ashan eldonya bard awi we ana ta3ban.",
+   "src": "aula-100"
+  },
+  {
+   "id": "esc-639-nao-pode-beber-este-cha-esta-muito-quente",
+   "pt": "Não pode beber este chá, está muito quente.",
+   "ar": "ماينفَعش تشرَب الشاي ده، سُخن أوي.",
+   "arabizi": "Mayenfa3sh teshrab elshay da, so5n awi.",
+   "src": "aula-100"
   }
  ],
  "leitura": [
