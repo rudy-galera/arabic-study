@@ -6,8 +6,8 @@
 // Atualizado pelo skill /arabic-class-update.
 // ─────────────────────────────────────────────────────────────────────
 const BANK = {
- "version": "2026-12-09",
- "baseadoEm": "Aulas até 100 (2026-12-09) · Apostila nível básico · Apostila 2 pp.1-37 (Unidades 7-8 completas) · cards do site",
+ "version": "2026-12-11",
+ "baseadoEm": "Aulas até 101 (2026-12-11) · Apostila nível básico · Apostila 2 pp.1-39 (Unidade 9 iniciada; p.39 até a tabela pagar/vender/comprar) · cards do site",
  "numeros": [
   {
    "id": "num-sefr",
@@ -3326,6 +3326,252 @@ const BANK = {
     "Eles/Elas": {
      "ar": "هما بييجوا",
      "arabizi": "Homa beiigu"
+    }
+   }
+  },
+  {
+   "id": "verbo-fata7",
+   "pt": "abrir (também: acender a luz, ligar o AC)",
+   "ar": "يِفتَح",
+   "arabizi": "yefta7",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَفتَح",
+     "arabizi": "Ana bafta7"
+    },
+    "Você (m)": {
+     "ar": "انتَ بِتِفتَح",
+     "arabizi": "Enta betefta7"
+    },
+    "Você (f)": {
+     "ar": "انتي بِتِفتَحي",
+     "arabizi": "Enty betefta7y"
+    },
+    "Ele": {
+     "ar": "هوَ بيفتَح",
+     "arabizi": "Howa biefta7"
+    },
+    "Ela": {
+     "ar": "هيَ بِتِفتَح",
+     "arabizi": "Heya betefta7"
+    },
+    "Nós": {
+     "ar": "إحنا بِنِفتَح",
+     "arabizi": "E7na benefta7"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتِفتَحوا",
+     "arabizi": "Entu betefta7u"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيفتَحوا",
+     "arabizi": "Homa biefta7u"
+    }
+   }
+  },
+  {
+   "id": "verbo-2afal",
+   "pt": "fechar (também: apagar a luz, desligar o celular)",
+   "ar": "يِقفِل",
+   "arabizi": "ye2fel",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَقفِل",
+     "arabizi": "Ana ba2fel"
+    },
+    "Você (m)": {
+     "ar": "انتَ بِتِقفِل",
+     "arabizi": "Enta bete2fel"
+    },
+    "Você (f)": {
+     "ar": "انتي بِتِقفِلي",
+     "arabizi": "Enty bete2fely"
+    },
+    "Ele": {
+     "ar": "هوَ بيقفِل",
+     "arabizi": "Howa bie2fel"
+    },
+    "Ela": {
+     "ar": "هيَ بِتِقفِل",
+     "arabizi": "Heya bete2fel"
+    },
+    "Nós": {
+     "ar": "إحنا بِنِقفِل",
+     "arabizi": "E7na bene2fel"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتِقفِلوا",
+     "arabizi": "Entu bete2felu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيقفِلوا",
+     "arabizi": "Homa bie2felu"
+    }
+   }
+  },
+  {
+   "id": "verbo-sha8al",
+   "pt": "ligar (aparelho)",
+   "ar": "يِشَغَل",
+   "arabizi": "yesha8al",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَشَغَل",
+     "arabizi": "Ana basha8al"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتشَغَل",
+     "arabizi": "Enta betsha8al"
+    },
+    "Você (f)": {
+     "ar": "انتي بتشَغَلي",
+     "arabizi": "Enty betsha8aly"
+    },
+    "Ele": {
+     "ar": "هوَ بيشَغَل",
+     "arabizi": "Howa beisha8al"
+    },
+    "Ela": {
+     "ar": "هيَ بتشَغَل",
+     "arabizi": "Heya betsha8al"
+    },
+    "Nós": {
+     "ar": "إحنا بنشَغَل",
+     "arabizi": "E7na bensha8al"
+    },
+    "Vocês": {
+     "ar": "انتوا بتشَغَلوا",
+     "arabizi": "Entu betsha8alu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيشَغَلوا",
+     "arabizi": "Homa beisha8alu"
+    }
+   }
+  },
+  {
+   "id": "verbo-tafa",
+   "pt": "desligar / apagar (cigarro, aparelho)",
+   "ar": "يِطفي",
+   "arabizi": "yetfi",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَطفي",
+     "arabizi": "Ana batfy"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتطفي",
+     "arabizi": "Enta betetfy"
+    },
+    "Você (f)": {
+     "ar": "انتي بتطفي",
+     "arabizi": "Enty betetfy"
+    },
+    "Ele": {
+     "ar": "هوَ بيطفي",
+     "arabizi": "Howa bietfy"
+    },
+    "Ela": {
+     "ar": "هيَ بتطفي",
+     "arabizi": "Heya betetfy"
+    },
+    "Nós": {
+     "ar": "إحنا بنطفي",
+     "arabizi": "E7na benetfy"
+    },
+    "Vocês": {
+     "ar": "انتوا بتطفوا",
+     "arabizi": "Entu betetfu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيطفوا",
+     "arabizi": "Homa bietfu"
+    }
+   }
+  },
+  {
+   "id": "verbo-dafa3",
+   "pt": "pagar",
+   "ar": "يِدفَع",
+   "arabizi": "yetfa3",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَدفَع",
+     "arabizi": "Ana batfa3"
+    },
+    "Você (m)": {
+     "ar": "انتَ بِتِدفَع",
+     "arabizi": "Enta betetfa3"
+    },
+    "Você (f)": {
+     "ar": "انتي بِتِدفَعي",
+     "arabizi": "Enty betetfa3y"
+    },
+    "Ele": {
+     "ar": "هوَ بيدفَع",
+     "arabizi": "Howa bietfa3"
+    },
+    "Ela": {
+     "ar": "هيَ بِتِدفَع",
+     "arabizi": "Heya betetfa3"
+    },
+    "Nós": {
+     "ar": "إحنا بِنِدفَع",
+     "arabizi": "E7na benetfa3"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتِدفَعوا",
+     "arabizi": "Entu betetfa3u"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيدفَعوا",
+     "arabizi": "Homa bietfa3u"
+    }
+   }
+  },
+  {
+   "id": "verbo-ba3",
+   "pt": "vender",
+   "ar": "يِبيع",
+   "arabizi": "yebi3",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَبيع",
+     "arabizi": "Ana babi3"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتبيع",
+     "arabizi": "Enta betbi3"
+    },
+    "Você (f)": {
+     "ar": "انتي بتبيعي",
+     "arabizi": "Enty betbi3y"
+    },
+    "Ele": {
+     "ar": "هوَ بيبيع",
+     "arabizi": "Howa beibi3"
+    },
+    "Ela": {
+     "ar": "هيَ بتبيع",
+     "arabizi": "Heya betbi3"
+    },
+    "Nós": {
+     "ar": "إحنا بنبيع",
+     "arabizi": "E7na benbi3"
+    },
+    "Vocês": {
+     "ar": "انتوا بتبيعوا",
+     "arabizi": "Entu betbi3u"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيبيعوا",
+     "arabizi": "Homa beibi3u"
     }
    }
   }
@@ -11170,6 +11416,118 @@ const BANK = {
    "pt": "véspera de Natal",
    "ar": "ليلة الكريسماس",
    "arabizi": "leilet elkrismas"
+  },
+  {
+   "id": "voc-lugares-setara",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "cortina",
+   "ar": "سِتارة",
+   "arabizi": "setara"
+  },
+  {
+   "id": "voc-lugares-nur",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "luz",
+   "ar": "نور",
+   "arabizi": "nur"
+  },
+  {
+   "id": "voc-lugares-saydaleya",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "farmácia",
+   "ar": "الصيدلية",
+   "arabizi": "elsaydaleya"
+  },
+  {
+   "id": "voc-lugares-8assala",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "máquina de lavar roupa",
+   "ar": "غَسالة",
+   "arabizi": "8assala"
+  },
+  {
+   "id": "voc-lugares-sa5an",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "aquecedor (de água)",
+   "ar": "سَخان",
+   "arabizi": "sa5an"
+  },
+  {
+   "id": "voc-lugares-dafaya",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "aquecedor (de ambiente)",
+   "ar": "دَفاية",
+   "arabizi": "dafaya"
+  },
+  {
+   "id": "voc-lugares-mikrowave",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "micro-ondas",
+   "ar": "المايكرويف",
+   "arabizi": "elmicrowave"
+  },
+  {
+   "id": "voc-outros-mouazaf",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "funcionário",
+   "ar": "موظف",
+   "arabizi": "mouazaf"
+  },
+  {
+   "id": "voc-outros-mouazafin",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "os funcionários",
+   "ar": "الموظفين",
+   "arabizi": "elmouazafin"
+  },
+  {
+   "id": "voc-outros-bernameg",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "programa (de TV)",
+   "ar": "برنامج",
+   "arabizi": "bernameg"
+  },
+  {
+   "id": "voc-outros-segara",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "cigarro",
+   "ar": "السِجارة",
+   "arabizi": "elsegara"
+  },
+  {
+   "id": "voc-adjetivos-7adis",
+   "cat": "adjetivos",
+   "catLabel": "Adjetivos comuns",
+   "pt": "moderno / moderna",
+   "ar": "حَديث / حَديثة",
+   "arabizi": "7adis / 7adissa"
+  },
+  {
+   "id": "voc-sentimentos-ba5af",
+   "cat": "sentimentos",
+   "catLabel": "Sentimentos",
+   "pt": "eu fico com medo / tenho medo",
+   "ar": "أنا بَخاف",
+   "arabizi": "ana ba5af"
+  },
+  {
+   "id": "voc-tempo-3ala-elsa3a",
+   "cat": "tempo",
+   "catLabel": "Tempo",
+   "pt": "por volta das (horas)",
+   "ar": "عَلى الساعة",
+   "arabizi": "3ala elsa3a"
   }
  ],
  "familia": [
@@ -17543,6 +17901,202 @@ const BANK = {
    "ar": "ماينفَعش تشرَب الشاي ده، سُخن أوي.",
    "arabizi": "Mayenfa3sh teshrab elshay da, so5n awi.",
    "src": "aula-100"
+  },
+  {
+   "id": "esc-640-pode-acender-a-luz-do-quarto-por-favor-m",
+   "pt": "Pode acender a luz do quarto, por favor? (m)",
+   "ar": "مُمكِن تِفتَح نور الأوضة لو سمحت؟",
+   "arabizi": "Momken tefta7 nur elouda lau sama7t?",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-641-pode-acender-a-luz-do-quarto-por-favor-f",
+   "pt": "Pode acender a luz do quarto, por favor? (f)",
+   "ar": "مُمكِن تفتحي نور الأوضة لو سمحتي؟",
+   "arabizi": "Momken tefta7i nur elouda lau sama7ti?",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-642-a-farmacia-abre-24-horas",
+   "pt": "A farmácia abre 24 horas.",
+   "ar": "الصيدلية بِتِفتَح 24 (أربعة وعشرين) ساعة.",
+   "arabizi": "Elsaydaleya betefta7 24 sa3a.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-643-esta-muito-frio-nao-quero-abrir-a-janela",
+   "pt": "Está muito frio, não quero abrir a janela.",
+   "ar": "الدُنيا بَرد أوي، مِش عايز أفتَح الشِباك.",
+   "arabizi": "Eldonya bard awi, mesh 3aeiz afta7 elshebak.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-644-ela-esta-sozinha-em-casa-por-isso-nao-quer-abrir-a",
+   "pt": "Ela está sozinha em casa, por isso não quer abrir a porta.",
+   "ar": "هي لِوَحدَها في البيت، عَشان كدة، مِش عايزة تِفتَح الباب.",
+   "arabizi": "Heya leua7daha fe elbeit, 3ashan keda mesh 3aeiza tefta7 elbab.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-645-nos-sempre-abrimos-a-loja-as-7-20",
+   "pt": "Nós sempre abrimos a loja às 7:20.",
+   "ar": "احنا دايماً بِنفتَح المَحَل الساعة سبعة وتِلت.",
+   "arabizi": "E7na dayman benefta7 elma7al elsa3a sab3a we telt.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-646-podem-abrir-a-porta-do-carro-por-favor",
+   "pt": "Podem abrir a porta do carro, por favor?",
+   "ar": "مُمكِن تفتحوا باب العربية لو سمحتوا؟",
+   "arabizi": "Momken tefta7u bab el3arabeya lau sama7tu?",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-647-os-funcionarios-nao-podem-ligar-o-ar-condicionado",
+   "pt": "Os funcionários não podem ligar o ar-condicionado.",
+   "ar": "الموظفين ماينفعش يفتحوا التَكييف.",
+   "arabizi": "Elmouazafin mayenfa3sh yefta7u eltakiif.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-648-pode-apagar-a-luz-antes-de-sair-eu-quero-dormir-m",
+   "pt": "Pode apagar a luz antes de sair? Eu quero dormir. (m)",
+   "ar": "مُمكِن تِقفِل النور قَبل ما تُخرُج؟ أنا عايز أنام.",
+   "arabizi": "Momken te2fel elnur 2abl ma to5rog? Ana 3aeiz anam.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-649-pode-apagar-a-luz-antes-de-sair-eu-quero-dormir-f",
+   "pt": "Pode apagar a luz antes de sair? Eu quero dormir. (f)",
+   "ar": "مُمكِن تِقفلي النور قبل ما تخرجي؟ أنا عايز أنام.",
+   "arabizi": "Momken te2fely elnur 2abl ma to5rogy? Ana 3aeiz anam.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-650-eu-quero-fechar-a-janela-mas-o-ahmed-esta-com-calo",
+   "pt": "Eu quero fechar a janela, mas o Ahmed está com calor.",
+   "ar": "أنا عايِز أقفِل الشِباك، بَس أحمَد حَران.",
+   "arabizi": "Ana 3aeiz a2fel elshebak bas Ahmed 7arran.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-651-ele-nao-quer-fechar-a-porta",
+   "pt": "Ele não quer fechar a porta.",
+   "ar": "هو مِش عايز يِقفِل الباب.",
+   "arabizi": "Howa mesh 3aeiz ye2fel elbab.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-652-a-farmacia-fecha-por-volta-das-10-30",
+   "pt": "A farmácia fecha por volta das 10:30.",
+   "ar": "الصيدلية بتقفل عَلى الساعة عشرة ونُص.",
+   "arabizi": "Elsaydaleya bete2fel 3ala elsa3a 3ashara we nos.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-653-voces-nao-podem-apagar-a-luz-da-casa-toda-porque-a",
+   "pt": "Vocês não podem apagar a luz da casa toda, porque as crianças ficam com medo.",
+   "ar": "ماينفعش تِقفلوا نور البيت كُلُه عشان الوِلاد بيخافوا.",
+   "arabizi": "Mayenfa3sh te2felu nur elbeit kolo 3ashan eluelad bei5afu.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-654-voce-quer-lavar-esta-camisa-eu-vou-ligar-a-maquina",
+   "pt": "Você quer lavar esta camisa? Eu vou ligar a máquina de lavar. (m)",
+   "ar": "انتَ عايز تغسل القَميص ده؟ هَشَغَل الغَسالة.",
+   "arabizi": "Enta 3aeiz te8sel el2amis da? Hasha8al el8assala.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-655-voce-quer-lavar-esta-camisa-eu-vou-ligar-a-maquina",
+   "pt": "Você quer lavar esta camisa? Eu vou ligar a máquina de lavar. (f)",
+   "ar": "انتي عايزة تغسلي القميص ده؟ هشغل الغسالة.",
+   "arabizi": "Enty 3aeiza te8sely el2amis da? Hasha8al el8assala.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-656-ahmed-quer-ligar-o-micro-ondas-porque-a-comida-est",
+   "pt": "Ahmed quer ligar o micro-ondas porque a comida está fria.",
+   "ar": "أحمَد عايز يِشَغَل المايكرويف عشان الأكل بارِد (ساقِع).",
+   "arabizi": "Ahmed 3aeiz yesha8al elmicrowave 3ashan elakl bared (sa2e3).",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-657-ela-nao-quer-ligar-o-radio-agora-porque-esta-com-d",
+   "pt": "Ela não quer ligar o rádio agora porque está com dor de cabeça.",
+   "ar": "هي مِش عايزة تشغل الراديو دلوقتي عشان مِصَدَعة.",
+   "arabizi": "Heya mesh 3aeiza tesha8al elradyo delua2ty 3ashan messada3a.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-658-nos-sempre-ligamos-a-tv-quando-estamos-jantando-pa",
+   "pt": "Nós sempre ligamos a TV quando estamos jantando, para assistir o programa do Ramez.",
+   "ar": "احنا دايماً بِنشَغَل التلفزيون لَما بِنتعَشى عَشان نِتفَرَج عَلى برنامج رامز.",
+   "arabizi": "E7na dayman bensha8al eltelefezion lamma benet3asha 3ashan netfarag 3ala bernameg Ramez.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-659-as-criancas-nao-podem-ligar-a-tv-sozinhas-tem-que-",
+   "pt": "As crianças não podem ligar a TV sozinhas, têm que dizer aos pais primeiro.",
+   "ar": "الأطفال ماينفعش يِشَغَلوا التلفزيون لوحدُهُم، لازِم يِقولوا لِماما وبابا الأوِل.",
+   "arabizi": "Elatfal mayenfa3sh yesha8alu eltelefezion leua7dohom, lazem ye2ulu le mama we baba elauel.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-660-pode-apagar-o-cigarro-por-favor",
+   "pt": "Pode apagar o cigarro, por favor?",
+   "ar": "مُمكِن تطفي السِجارة لو سمحت؟",
+   "arabizi": "Momken tetfi elsegara lau sama7t?",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-661-eu-quero-desligar-o-radio-antes-de-dormir",
+   "pt": "Eu quero desligar o rádio antes de dormir.",
+   "ar": "أنا عايِز أطفي الراديو قبل ما أنام.",
+   "arabizi": "Ana 3aeiz atfi elradyo 2abl ma anam.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-662-ahmed-precisa-desligar-o-aquecedor-antes-de-sair-d",
+   "pt": "Ahmed precisa desligar o aquecedor antes de sair de casa.",
+   "ar": "أحمَد مِحتاج يِطفي السَخان قَبل ما يُخرُج مِن البيت.",
+   "arabizi": "Ahmed me7tag yetfi elsa5an 2abl ma yo5rog men elbeit.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-663-voces-estao-ligando-e-desligando-o-aquecedor-estou",
+   "pt": "Vocês estão ligando e desligando o aquecedor! Estou com frio!",
+   "ar": "انتوا بتشغلوا وبتطفوا الدفاية! أنا بَردان!",
+   "arabizi": "Entu betsha8alu we betetfu eldafaya! Ana bardan!",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-664-nos-vamos-desligar-o-celular-para-dormir",
+   "pt": "Nós vamos desligar o celular para dormir.",
+   "ar": "احنا هَنِقفِل الموبايل عشان نِنام.",
+   "arabizi": "E7na hane2fel elmobile 3ashan nenam.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-665-eu-quero-muito-comprar-um-carro-moderno-mas-para-i",
+   "pt": "Eu quero muito comprar um carro moderno, mas para isso tenho que vender o antigo.",
+   "ar": "أنا نِفسي أشتري عربية حديثة، بس عشان أعمِل كدة لازِم أبيع القديمة.",
+   "arabizi": "Ana nefsi ashtery 3arabeya 7adissa bas 3ashan a3mel keda lazem abi3 el2adima.",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-666-voce-quer-vender-o-apartamento-por-quanto-m",
+   "pt": "Você quer vender o apartamento por quanto? (m)",
+   "ar": "انتَ عايز تبيع الشقة بِكام؟",
+   "arabizi": "Enta 3aeiz tebi3 elsha2a bekam?",
+   "src": "aula-101"
+  },
+  {
+   "id": "esc-667-voce-quer-vender-o-apartamento-por-quanto-f",
+   "pt": "Você quer vender o apartamento por quanto? (f)",
+   "ar": "انتي عايزة تبيعي الشقة بكام؟",
+   "arabizi": "Enty 3aeiza tebi3i elsha2a bekam?",
+   "src": "aula-101"
   }
  ],
  "leitura": [
