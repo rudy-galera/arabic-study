@@ -6,8 +6,8 @@
 // Atualizado pelo skill /arabic-class-update.
 // ─────────────────────────────────────────────────────────────────────
 const BANK = {
- "version": "2026-12-11",
- "baseadoEm": "Aulas até 101 (2026-12-11) · Apostila nível básico · Apostila 2 pp.1-39 (Unidade 9 iniciada; p.39 até a tabela pagar/vender/comprar) · cards do site",
+ "version": "2026-12-16",
+ "baseadoEm": "Aulas até 102 (2026-12-16) · Apostila nível básico · Apostila 2 pp.1-42 (p.42 até o diálogo da Soha, sem gabarito ainda) · cards do site",
  "numeros": [
   {
    "id": "num-sefr",
@@ -3574,6 +3574,170 @@ const BANK = {
      "arabizi": "Homa beibi3u"
     }
    }
+  },
+  {
+   "id": "verbo-esta5dem",
+   "pt": "usar (verbo com خ)",
+   "ar": "يِستَخدِم",
+   "arabizi": "yesta5dem",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَستَخدِم",
+     "arabizi": "Ana basta5dem"
+    },
+    "Você (m)": {
+     "ar": "انتَ بِتِستَخدِم",
+     "arabizi": "Enta betesta5dem"
+    },
+    "Você (f)": {
+     "ar": "انتي بِتِستَخدِمي",
+     "arabizi": "Enty betesta5demy"
+    },
+    "Ele": {
+     "ar": "هوَ بيستَخدِم",
+     "arabizi": "Howa biesta5dem"
+    },
+    "Ela": {
+     "ar": "هيَ بِتِستَخدِم",
+     "arabizi": "Heya betesta5dem"
+    },
+    "Nós": {
+     "ar": "إحنا بِنِستَخدِم",
+     "arabizi": "E7na benesta5dem"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتِستَخدِموا",
+     "arabizi": "Entu betesta5demu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيستَخدِموا",
+     "arabizi": "Homa biesta5demu"
+    }
+   }
+  },
+  {
+   "id": "verbo-esta3mel",
+   "pt": "usar (verbo com ع)",
+   "ar": "يِستَعمِل",
+   "arabizi": "yesta3mel",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَستَعمِل",
+     "arabizi": "Ana basta3mel"
+    },
+    "Você (m)": {
+     "ar": "انتَ بِتِستَعمِل",
+     "arabizi": "Enta betesta3mel"
+    },
+    "Você (f)": {
+     "ar": "انتي بِتِستَعمِلي",
+     "arabizi": "Enty betesta3mely"
+    },
+    "Ele": {
+     "ar": "هوَ بيستَعمِل",
+     "arabizi": "Howa biesta3mel"
+    },
+    "Ela": {
+     "ar": "هيَ بِتِستَعمِل",
+     "arabizi": "Heya betesta3mel"
+    },
+    "Nós": {
+     "ar": "إحنا بِنِستَعمِل",
+     "arabizi": "E7na benesta3mel"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتِستَعمِلوا",
+     "arabizi": "Entu betesta3melu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيستَعمِلوا",
+     "arabizi": "Homa biesta3melu"
+    }
+   }
+  },
+  {
+   "id": "verbo-sala7",
+   "pt": "consertar",
+   "ar": "يِصَلَح",
+   "arabizi": "yessala7",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَصَلَح",
+     "arabizi": "Ana bassala7"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتصَلَح",
+     "arabizi": "Enta betssala7"
+    },
+    "Você (f)": {
+     "ar": "انتي بتصَلَحي",
+     "arabizi": "Enty betssala7y"
+    },
+    "Ele": {
+     "ar": "هوَ بيصَلَح",
+     "arabizi": "Howa beissala7"
+    },
+    "Ela": {
+     "ar": "هيَ بتصَلَح",
+     "arabizi": "Heya betssala7"
+    },
+    "Nós": {
+     "ar": "إحنا بِنصَلَح",
+     "arabizi": "E7na benssala7"
+    },
+    "Vocês": {
+     "ar": "انتوا بِتصَلَحوا",
+     "arabizi": "Entu betssala7u"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيصَلَحوا",
+     "arabizi": "Homa beissala7u"
+    }
+   }
+  },
+  {
+   "id": "verbo-7at",
+   "pt": "colocar / pôr",
+   "ar": "يِحُط",
+   "arabizi": "ye7ot",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَحُط",
+     "arabizi": "Ana ba7ot"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتحُط",
+     "arabizi": "Enta bet7ot"
+    },
+    "Você (f)": {
+     "ar": "انتي بتحُطي",
+     "arabizi": "Enty bet7oty"
+    },
+    "Ele": {
+     "ar": "هوَ بيحُط",
+     "arabizi": "Howa bei7ot"
+    },
+    "Ela": {
+     "ar": "هيَ بتحُط",
+     "arabizi": "Heya bet7ot"
+    },
+    "Nós": {
+     "ar": "إحنا بِنحُط",
+     "arabizi": "E7na ben7ot"
+    },
+    "Vocês": {
+     "ar": "انتوا بتحُطوا",
+     "arabizi": "Entu bet7otu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيحُطوا",
+     "arabizi": "Homa bei7otu"
+    }
+   }
   }
  ],
  "vocab": [
@@ -5093,7 +5257,7 @@ const BANK = {
    "id": "voc-lugares-forn",
    "cat": "lugares",
    "catLabel": "Lugares",
-   "pt": "padaria",
+   "pt": "padaria / forno",
    "ar": "فُرن",
    "arabizi": "forn"
   },
@@ -11528,6 +11692,174 @@ const BANK = {
    "pt": "por volta das (horas)",
    "ar": "عَلى الساعة",
    "arabizi": "3ala elsa3a"
+  },
+  {
+   "id": "voc-compras-cash",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "à vista / em dinheiro",
+   "ar": "كاش",
+   "arabizi": "cash"
+  },
+  {
+   "id": "voc-compras-fatura",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "conta / fatura",
+   "ar": "فاتورة",
+   "arabizi": "fatura"
+  },
+  {
+   "id": "voc-tempo-a5er-el-shahr",
+   "cat": "tempo",
+   "catLabel": "Tempo",
+   "pt": "final do mês",
+   "ar": "أخِر الشَهر",
+   "arabizi": "a5er el shahr"
+  },
+  {
+   "id": "voc-outros-shampoo",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "xampu",
+   "ar": "شامبو",
+   "arabizi": "shampoo"
+  },
+  {
+   "id": "voc-lugares-talaga",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "geladeira",
+   "ar": "تَلاجة",
+   "arabizi": "talaga"
+  },
+  {
+   "id": "voc-lugares-vasa",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "vaso",
+   "ar": "فازة",
+   "arabizi": "vasa"
+  },
+  {
+   "id": "voc-lugares-tarabeza",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "mesa",
+   "ar": "تَرابيزة",
+   "arabizi": "tarabeza"
+  },
+  {
+   "id": "voc-compras-visa",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "cartão (Visa)",
+   "ar": "فيزا",
+   "arabizi": "visa"
+  },
+  {
+   "id": "voc-compras-fauatir",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "contas / faturas (plural)",
+   "ar": "فَواتير",
+   "arabizi": "fauatir"
+  },
+  {
+   "id": "voc-compras-igar",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "aluguel",
+   "ar": "إيجار",
+   "arabizi": "igar"
+  },
+  {
+   "id": "voc-compras-se3r",
+   "cat": "compras",
+   "catLabel": "Compras e dinheiro",
+   "pt": "preço",
+   "ar": "سِعر",
+   "arabizi": "se3r"
+  },
+  {
+   "id": "voc-outros-mokalma",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "chamada (telefônica)",
+   "ar": "مُكالمة",
+   "arabizi": "mokalma"
+  },
+  {
+   "id": "voc-outros-zaka2-estena3i",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "inteligência artificial (IA)",
+   "ar": "الذكاء الاصطناعي",
+   "arabizi": "elzaka2 elestena3i"
+  },
+  {
+   "id": "voc-outros-gouanti",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "luvas",
+   "ar": "جوانتي",
+   "arabizi": "gouanti"
+  },
+  {
+   "id": "voc-outros-mequiaj",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "maquiagem",
+   "ar": "مكياج",
+   "arabizi": "mequiaj"
+  },
+  {
+   "id": "voc-outros-mekaniki",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "mecânico",
+   "ar": "ميكانيكي",
+   "arabizi": "mekaniki"
+  },
+  {
+   "id": "voc-outros-kahroba2i",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "eletricista",
+   "ar": "كهربائي",
+   "arabizi": "kahroba2i"
+  },
+  {
+   "id": "voc-outros-sha8al",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "funcionando / que funciona (m / f)",
+   "ar": "شَغال / شَغالة",
+   "arabizi": "sha8al / sha8ala"
+  },
+  {
+   "id": "voc-outros-mofta7",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "chave",
+   "ar": "مُفتاح",
+   "arabizi": "mofta7"
+  },
+  {
+   "id": "voc-lugares-7anafeya",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "torneira",
+   "ar": "حَنَفية",
+   "arabizi": "7anafeya"
+  },
+  {
+   "id": "voc-lugares-sofra",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "mesa de jantar",
+   "ar": "سُفرة",
+   "arabizi": "sofra"
   }
  ],
  "familia": [
@@ -18097,6 +18429,209 @@ const BANK = {
    "ar": "انتي عايزة تبيعي الشقة بكام؟",
    "arabizi": "Enty 3aeiza tebi3i elsha2a bekam?",
    "src": "aula-101"
+  },
+  {
+   "id": "esc-668-eu-gosto-de-pagar-em-cartao",
+   "pt": "Eu gosto de pagar em cartão.",
+   "ar": "أنا بَحِب أدفَع بالفيزا.",
+   "arabizi": "Ana ba7eb atfa3 belvisa.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-669-ahmed-precisa-pagar-o-aluguel-antes-do-dia-10",
+   "pt": "Ahmed precisa pagar o aluguel antes do dia 10.",
+   "ar": "أحمَد مِحتاج يِدفَع الإيجار قَبل يوم 10.",
+   "arabizi": "Ahmed mei7tag yetfa3 eligar 2abl youm 3ashara.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-670-nada-nao-quer-pagar-o-preco-todo-agora",
+   "pt": "Nada não quer pagar o preço todo agora.",
+   "ar": "ندى مِش عايزة تِدفَع السِعر كُلُه دلوقتي.",
+   "arabizi": "Nada mesh 3aeiza tetfa3 else3r kolo delua2ty.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-671-o-senhor-quer-pagar-a-vista-ou-em-cartao",
+   "pt": "O senhor quer pagar à vista ou em cartão?",
+   "ar": "حَضرِتَك عايز تِدفَع كاش وَلا فيزا؟",
+   "arabizi": "7adretak 3aeiz tetfa3 cash wala visa?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-672-a-senhora-quer-pagar-a-vista-ou-em-cartao",
+   "pt": "A senhora quer pagar à vista ou em cartão?",
+   "ar": "حَضرِتِك عايزة تِدفَعي كاش وَلا فيزا؟",
+   "arabizi": "7adretek 3aeiza tetfa3y cash wala visa?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-673-nos-sempre-pagamos-a-vista-porque-nao-gostamos-de-",
+   "pt": "Nós sempre pagamos à vista porque não gostamos de pagar em cartão.",
+   "ar": "احنا دايماً بِنِدفَع كاش عشان مابنحبش ندفَع بالفيزا.",
+   "arabizi": "E7na dayman benetfa3 cash 3ashan maben7ebesh netfa3 belvisa.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-674-voces-tem-que-pagar-o-aluguel-amanha",
+   "pt": "Vocês têm que pagar o aluguel amanhã.",
+   "ar": "انتوا لازِم تِدفَعوا الإيجار بكرة.",
+   "arabizi": "Entu lazem tetfa3u eligar bokra.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-675-ahmed-e-mostafa-precisam-pagar-as-contas-de-luz-e-",
+   "pt": "Ahmed e Mostafa precisam pagar as contas de luz e água na segunda-feira de manhã.",
+   "ar": "أحمَد ومُصطَفى مِحتاجين يِدفَعوا فواتير النور والماية يوم الاتنين الصُبح.",
+   "arabizi": "Ahmed we Mostafa mei7tagin yetfa3u fauatir elnur we elmaya youm eletnein elsob7.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-676-posso-usar-o-seu-celular-para-fazer-uma-chamada",
+   "pt": "Posso usar o seu celular para fazer uma chamada?",
+   "ar": "مُمكِن أستَخدِم موبايلَك عشان أعمل مُكالمة؟",
+   "arabizi": "Momken asta5dem mobaylak 3ashan a3mel mokalma?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-677-ali-sempre-usa-as-minhas-coisas",
+   "pt": "Ali sempre usa as minhas coisas!",
+   "ar": "علي دايماً بيستَخدِم حاجاتي!",
+   "arabizi": "3Aly dayman biesta5dem 7agaty!",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-678-a-minha-irma-gosta-muito-de-usar-este-xampu",
+   "pt": "A minha irmã gosta muito de usar este xampu!",
+   "ar": "أختي بِتحِب تِستَخدِم الشامبو ده أوي!",
+   "arabizi": "O5ty bet7eb testa5dem elshampoo da awi!",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-679-voce-esta-usando-esta-caneta-se-nao-posso-usa-la-m",
+   "pt": "Você está usando esta caneta? Se não, posso usá-la? (m)",
+   "ar": "انتَ بِتِستَخدِم القلم ده؟ لَو لا، مُمكِن أستَخدِمُه؟",
+   "arabizi": "Enta betesta5dem el2alam da? Lau la2, momken asta5demo?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-680-voce-esta-usando-esta-caneta-se-nao-posso-usa-la-f",
+   "pt": "Você está usando esta caneta? Se não, posso usá-la? (f)",
+   "ar": "انتي بِتِستَخدِمي القلم ده؟ لَو لا، مُمكِن أستَخدِمُه؟",
+   "arabizi": "Enty betesta5demy el2alam da? Lau la2, momken asta5demo?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-681-nos-usamos-muito-a-ia-na-empresa",
+   "pt": "Nós usamos muito a IA na empresa.",
+   "ar": "احنا بنستخدِم الذكاء الاصطناعي في الشركة كتير.",
+   "arabizi": "E7na benesta5dem elzaka2 elestena3i fe elsherka ketir.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-682-voces-nao-podem-usar-as-minhas-coisas-nao-e-permit",
+   "pt": "Vocês não podem usar as minhas coisas! Não é permitido!",
+   "ar": "ماينفَعش تِستَعمِلوا حاجاتي! مِش مَسموح!",
+   "arabizi": "Mayenfa3sh testa3melu 7agaty! Mesh masmu7!",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-683-os-meus-colegas-gostam-de-usar-o-meu-computador-po",
+   "pt": "Os meus colegas gostam de usar o meu computador porque é moderno.",
+   "ar": "زمايلي بيحبوا يِستَعمِلوا لابتوبي عشانُه حَديث.",
+   "arabizi": "Zamayly bei7ebu yesta3melu laptopy 3ashano 7adis.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-684-eu-sempre-uso-luvas-quando-cozinho",
+   "pt": "Eu sempre uso luvas quando cozinho.",
+   "ar": "أنا دايماً بَستَعمِل جوانتي لَمّا بَطبُخ.",
+   "arabizi": "Ana dayman basta3mel gouanti lamma batbo5.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-685-sara-gosta-de-comprar-maquiagem-mas-ela-nao-a-usa-",
+   "pt": "Sara gosta de comprar maquiagem, mas ela não a usa muito.",
+   "ar": "سارة بتحِب تِشتري مكياج بَس هي مابتِستَعمِلوش كتير.",
+   "arabizi": "Sara bet7eb teshtery mequiaj bas heya mabetesta3melush ketir.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-686-eu-preciso-ir-ao-mecanico-amanha-para-consertar-o-",
+   "pt": "Eu preciso ir ao mecânico amanhã para consertar o carro.",
+   "ar": "أنا مِحتاج أروح الميكانيكي بكرة عشان أصَلَح العربية.",
+   "arabizi": "Ana mei7tag aru7 elmekaniki bokra 3ashan assala7 el3arabeya.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-687-ahmed-sabe-consertar-tudo-em-casa",
+   "pt": "Ahmed sabe consertar tudo em casa.",
+   "ar": "أحمَد بيعرَف يِصَلَح كُل حاجة في البيت.",
+   "arabizi": "Ahmed bie3raf yessala7 kol 7aga fe elbeit.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-688-rania-quer-consertar-o-carro-mas-ela-nao-conhece-u",
+   "pt": "Rania quer consertar o carro, mas ela não conhece um mecânico bom.",
+   "ar": "رانيا عايزة تِصَلَح العربية بَس هي ماتِعرَفش ميكانيكي كويس.",
+   "arabizi": "Rania 3aeiza tessala7 el3arabeya bas heya mate3rafsh mekaniki kowayes.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-689-voce-pode-consertar-esta-torneira-m",
+   "pt": "Você pode consertar esta torneira? (m)",
+   "ar": "مُمكِن تِصَلَح الحَنَفية دي؟",
+   "arabizi": "Momken tessala7 el7anafeya di?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-690-voce-pode-consertar-esta-torneira-f",
+   "pt": "Você pode consertar esta torneira? (f)",
+   "ar": "مُمكِن تِصَلَحي الحَنَفية دي؟",
+   "arabizi": "Momken tessala7y el7anafeya di?",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-691-nos-estamos-tentando-ligar-o-ar-condicionado-mas-n",
+   "pt": "Nós estamos tentando ligar o ar-condicionado, mas não está funcionando; precisamos ligar para o eletricista para consertá-lo.",
+   "ar": "احنا بنحاوِل نِشَغَل التكييف بَس مِش شَغال، مِحتاجين نِتِصِل بالكهربائي عشان يِصَلَحُه.",
+   "arabizi": "E7na ben7auel nesha8al eltakiif bas mesh sha8al, mei7tagin netessel belkahroba2i 3ashan yessala7o.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-692-eu-sempre-coloco-as-minhas-chaves-na-mesa-de-janta",
+   "pt": "Eu sempre coloco as minhas chaves na mesa de jantar.",
+   "ar": "أنا دايماً بَحُط مفاتيحي على السُفرة.",
+   "arabizi": "Ana dayman ba7ot mafati7y 3ala elsofra.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-693-ahmed-as-vezes-coloca-o-computador-dele-no-escrito",
+   "pt": "Ahmed às vezes coloca o computador dele no escritório do gerente.",
+   "ar": "أحمَد ساعات بيحُط لابتوبُه في مَكتَب المُدير.",
+   "arabizi": "Ahmed sa3at bei7ot laptopo fe maktab elmodir.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-694-e-necessario-que-voce-coloque-a-comida-na-geladeir",
+   "pt": "É necessário que você coloque a comida na geladeira antes de dormir. (m)",
+   "ar": "ضَروري تِحُط الأكل في التلاجة قبل ما تِنام.",
+   "arabizi": "Darury te7ot elakl fe eltalaga 2abl ma tenam.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-695-e-necessario-que-voce-coloque-a-comida-na-geladeir",
+   "pt": "É necessário que você coloque a comida na geladeira antes de dormir. (f)",
+   "ar": "ضَروري تِحُطي الأكل في التلاجة قبل ما تِنامي.",
+   "arabizi": "Darury te7oty elakl fe eltalaga 2abl ma tenamy.",
+   "src": "aula-102"
+  },
+  {
+   "id": "esc-696-nos-nao-queremos-colocar-as-coisas-do-karim-no-nos",
+   "pt": "Nós não queremos colocar as coisas do Karim no nosso quarto.",
+   "ar": "احنا مِش عايزين نحُط حاجات كريم في أوضِتنا.",
+   "arabizi": "E7na mesh 3aeizin no7ot 7agat Karim fe oudetna.",
+   "src": "aula-102"
   }
  ],
  "leitura": [
