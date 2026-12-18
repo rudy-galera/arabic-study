@@ -6,8 +6,8 @@
 // Atualizado pelo skill /arabic-class-update.
 // ─────────────────────────────────────────────────────────────────────
 const BANK = {
- "version": "2026-12-16",
- "baseadoEm": "Aulas até 102 (2026-12-16) · Apostila nível básico · Apostila 2 pp.1-42 (p.42 até o diálogo da Soha, sem gabarito ainda) · cards do site",
+ "version": "2026-12-18",
+ "baseadoEm": "Aulas até 103 (2026-12-18) · Apostila nível básico · Apostila 2 pp.1-46 (sem gabarito ainda: diálogo Amir e o pai p.42 e exercícios em branco das pp.45-46) · cards do site",
  "numeros": [
   {
    "id": "num-sefr",
@@ -3738,6 +3738,47 @@ const BANK = {
      "arabizi": "Homa bei7otu"
     }
    }
+  },
+  {
+   "id": "verbo-sab",
+   "pt": "deixar",
+   "ar": "يِسيب",
+   "arabizi": "yessib",
+   "grupo": "rotina",
+   "conj": {
+    "Eu": {
+     "ar": "أنا بَسيب",
+     "arabizi": "Ana bassib"
+    },
+    "Você (m)": {
+     "ar": "انتَ بتسيب",
+     "arabizi": "Enta betssib"
+    },
+    "Você (f)": {
+     "ar": "انتي بتسيبي",
+     "arabizi": "Enty betssiby"
+    },
+    "Ele": {
+     "ar": "هوَ بيسيب",
+     "arabizi": "Howa beissib"
+    },
+    "Ela": {
+     "ar": "هيَ بتسيب",
+     "arabizi": "Heya betssib"
+    },
+    "Nós": {
+     "ar": "إحنا بنسيب",
+     "arabizi": "E7na benssib"
+    },
+    "Vocês": {
+     "ar": "انتوا بتسيبوا",
+     "arabizi": "Entu betssibu"
+    },
+    "Eles/Elas": {
+     "ar": "هُما بيسيبوا",
+     "arabizi": "Homa beissibu"
+    }
+   }
   }
  ],
  "vocab": [
@@ -4081,7 +4122,7 @@ const BANK = {
    "id": "voc-saudacoes-ta3ala-ta3ali-ta3alu",
    "cat": "saudacoes",
    "catLabel": "Saudações",
-   "pt": "venha (m) / venha (f) / venham",
+   "pt": "venha (m) / venha (f) / venham — também «vamos…!» (sugestão)",
    "ar": "تعالى / تعالي / تعالوا",
    "arabizi": "ta3ala / ta3ali / ta3alu"
   },
@@ -9159,7 +9200,7 @@ const BANK = {
    "id": "voc-outros-basket",
    "cat": "outros",
    "catLabel": "Outros",
-   "pt": "basquete",
+   "pt": "basquete / cesto (de lixo)",
    "ar": "باسكِت",
    "arabizi": "basket",
    "imp": 1
@@ -9546,7 +9587,7 @@ const BANK = {
    "id": "voc-outros-mashru3",
    "cat": "outros",
    "catLabel": "Outros",
-   "pt": "projeto",
+   "pt": "projeto / negócio",
    "ar": "مَشروع",
    "arabizi": "mashru3",
    "imp": 1
@@ -11860,6 +11901,198 @@ const BANK = {
    "pt": "mesa de jantar",
    "ar": "سُفرة",
    "arabizi": "sofra"
+  },
+  {
+   "id": "voc-saudacoes-mategy-mategu",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "que tal…? / vamos…? (sugestão: singular / plural)",
+   "ar": "ماتيجي / ماتيجوا",
+   "arabizi": "mategy / mategu"
+  },
+  {
+   "id": "voc-saudacoes-yala-neru7",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "vamos (embora) + verbo: vamos ao shopping!",
+   "ar": "يَلا نِروح المول!",
+   "arabizi": "yala neru7 elmall"
+  },
+  {
+   "id": "voc-saudacoes-te7eb",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "gostaria de…? (para homem)",
+   "ar": "تِحِب",
+   "arabizi": "te7eb"
+  },
+  {
+   "id": "voc-saudacoes-a7eb",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "(eu) gostaria (resposta: sim, gostaria)",
+   "ar": "أحِب",
+   "arabizi": "a7eb"
+  },
+  {
+   "id": "voc-saudacoes-ma7ebesh",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "(eu) não gostaria (resposta)",
+   "ar": "ماحِبِش",
+   "arabizi": "ma7ebesh"
+  },
+  {
+   "id": "voc-saudacoes-kol-sana-we-enta-tayeb",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "parabéns (datas anuais: aniversário, ano novo) — para homem",
+   "ar": "كُل سنة وانتَ طَيِب",
+   "arabizi": "kol sana we enta tayeb"
+  },
+  {
+   "id": "voc-saudacoes-kol-sana-we-enty-tayeba",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "parabéns (datas anuais: aniversário, ano novo) — para mulher",
+   "ar": "كُل سنة وانتي طَيِبة",
+   "arabizi": "kol sana we enty tayeba"
+  },
+  {
+   "id": "voc-saudacoes-kol-sana-we-7adretak-tayeb",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "parabéns (datas anuais) — formal, para homem",
+   "ar": "كُل سنة وحَضرِتَك طَيِب",
+   "arabizi": "kol sana we 7adretak tayeb"
+  },
+  {
+   "id": "voc-lugares-ard",
+   "cat": "lugares",
+   "catLabel": "Lugares",
+   "pt": "chão",
+   "ar": "أرض",
+   "arabizi": "ard"
+  },
+  {
+   "id": "voc-outros-zebala",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "lixo",
+   "ar": "زِبالة",
+   "arabizi": "zebala"
+  },
+  {
+   "id": "voc-outros-le3ab",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "brinquedos",
+   "ar": "لِعَب",
+   "arabizi": "le3ab"
+  },
+  {
+   "id": "voc-saudacoes-7ader",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "está bem / sim, senhor(a) (obedecendo a um pedido)",
+   "ar": "حاضِر",
+   "arabizi": "7ader"
+  },
+  {
+   "id": "voc-saudacoes-7abiby",
+   "cat": "saudacoes",
+   "catLabel": "Saudações e cortesia",
+   "pt": "meu querido / meu amor",
+   "ar": "حَبيبي",
+   "arabizi": "7abiby"
+  },
+  {
+   "id": "voc-outros-mobaylat",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "celulares",
+   "ar": "موبايلات",
+   "arabizi": "mobaylat"
+  },
+  {
+   "id": "voc-outros-wa7ed-tany",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "outro (um outro)",
+   "ar": "واحِد تاني",
+   "arabizi": "wa7ed tany"
+  },
+  {
+   "id": "voc-outros-wa7da-tanya",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "outra (uma outra)",
+   "ar": "واحدة تانية",
+   "arabizi": "wa7da tanya"
+  },
+  {
+   "id": "voc-pronomes-bita3ty",
+   "cat": "pronomes",
+   "catLabel": "Pronomes pessoais e possessivos",
+   "pt": "meu / minha (objeto feminino, vem depois)",
+   "ar": "بِتاعتي",
+   "arabizi": "bita3ty"
+  },
+  {
+   "id": "voc-outros-felm-gedid",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "um filme novo",
+   "ar": "فيلم جِديد",
+   "arabizi": "felm gedid"
+  },
+  {
+   "id": "voc-outros-elfelm-elgedid",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "o filme novo (الـ nas duas palavras)",
+   "ar": "الفيلم الجِديد",
+   "arabizi": "elfelm elgedid"
+  },
+  {
+   "id": "voc-outros-ba7tafel",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "eu celebro / comemoro",
+   "ar": "أنا بَحتَفِل",
+   "arabizi": "ana ba7tafel"
+  },
+  {
+   "id": "voc-tempo-elsana-elgedida",
+   "cat": "tempo",
+   "catLabel": "Tempo",
+   "pt": "o ano novo (lit. o novo ano)",
+   "ar": "السنة الجِديدة",
+   "arabizi": "elsana elgedida"
+  },
+  {
+   "id": "voc-outros-business",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "negócio / empreendimento",
+   "ar": "بيزنِس",
+   "arabizi": "business"
+  },
+  {
+   "id": "voc-outros-zabatet",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "deu certo",
+   "ar": "ظَبَطِت",
+   "arabizi": "zabatet"
+  },
+  {
+   "id": "voc-outros-yemken-tozbot",
+   "cat": "outros",
+   "catLabel": "Outros",
+   "pt": "talvez dê certo",
+   "ar": "يِمكِن تُظبُط",
+   "arabizi": "yemken tozbot"
   }
  ],
  "familia": [
@@ -12222,6 +12455,12 @@ const BANK = {
    "pt": "sogra",
    "ar": "حَماة",
    "arabizi": "7amaa"
+  },
+  {
+   "id": "fam-7amaty",
+   "pt": "minha sogra",
+   "ar": "حَماتي",
+   "arabizi": "7amaty"
   }
  ],
  "perguntas": [
@@ -18632,6 +18871,181 @@ const BANK = {
    "ar": "احنا مِش عايزين نحُط حاجات كريم في أوضِتنا.",
    "arabizi": "E7na mesh 3aeizin no7ot 7agat Karim fe oudetna.",
    "src": "aula-102"
+  },
+  {
+   "id": "esc-697-soha-voce-esta-bem",
+   "pt": "Soha, você está bem?",
+   "ar": "يا سُها، انتي كويسة؟",
+   "arabizi": "Ya Soha, enty kowayesa?",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-698-meu-celular-nao-esta-funcionando-e-eu-o-uso-muito-",
+   "pt": "Meu celular não está funcionando, e eu o uso muito no trabalho.",
+   "ar": "موبايلي مِش شَغال، وأنا بَستَخدِمُه كتير في الشُغل.",
+   "arabizi": "Mobayly mesh sha8al, we ana basta5demo ketir fe elsho8l.",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-699-voce-pode-comprar-um-novo-f",
+   "pt": "Você pode comprar um novo! (f)",
+   "ar": "مُمكِن تِشتِري واحِد جِديد!",
+   "arabizi": "Momken teshtery wa7ed gedid!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-700-eu-nao-quero-comprar-um-novo-eu-nao-tenho-dinheiro",
+   "pt": "Eu não quero comprar um novo, eu não tenho dinheiro suficiente, eu quero consertá-lo. (f)",
+   "ar": "أنا مِش عايزة أشتِري واحِد جِديد، أنا مِش مَعايا فِلوس كِفاية، أنا عايزة أصَلَحُه.",
+   "arabizi": "Ana mesh 3aeiza ashtery wa7ed gedid, ana mesh ma3aya felus kefaya, ana 3aeiza assala7o.",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-701-voce-pode-vender-esse-celular-e-comprar-outro-novo",
+   "pt": "Você pode vender esse celular e comprar outro novo! (f)",
+   "ar": "مُمكِن تِبيعي الموبايل ده وتِشتِري واحِد تاني جِديد!",
+   "arabizi": "Momken tebi3y elmobile da we teshtery wa7ed tany gedid!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-702-eu-posso-te-ajudar-voce-pode-usar-o-meu-cartao-f",
+   "pt": "Eu posso te ajudar, você pode usar o meu cartão! (f)",
+   "ar": "أنا مُمكِن أساعدِك، مُمكِن تِستَخدِمي الفيزا بِتاعتي!",
+   "arabizi": "Ana momken assa3dek, momken testa5demy elvisa bita3ty!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-703-o-shopping-abre-amanha-as-10h-vamos-juntas",
+   "pt": "O shopping abre amanhã às 10h, vamos juntas?",
+   "ar": "المول بيفتَح بُكرة الساعة عَشَرة، يَلا نِروح مَعَ بَعض؟",
+   "arabizi": "Elmall biefta7 bokra elsa3a 3ashara, yala neru7 ma3a ba3d?",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-704-sim-claro-com-certeza",
+   "pt": "Sim, claro (com certeza)!",
+   "ar": "أيوة، طَبعاً (أكيد)!",
+   "arabizi": "Aywa, tab3an (akid)!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-705-vamos-visitar-a-vovo-na-sexta-feira-yala",
+   "pt": "Vamos visitar a vovó na sexta-feira! (yala)",
+   "ar": "يَلا نِزور تيتة يوم الجُمعة!",
+   "arabizi": "Yala nezur teta youm elgom3a!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-706-vamos-a-praia-comer-sorvete-e-tomar-sol-yala",
+   "pt": "Vamos à praia, comer sorvete e tomar sol! (yala)",
+   "ar": "يَلا نِروح البَحر وناكُل أيس كريم وناخُد شَمس!",
+   "arabizi": "Yala neru7 elba7r we nakol ice cream we na5od shams!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-707-vamos-comprar-pipoca-e-assistir-ao-filme-novo-no-c",
+   "pt": "Vamos comprar pipoca e assistir ao filme novo no cinema! (yala)",
+   "ar": "يَلا نِشتِري فِشار ونِتفَرَج عَلى الفيلم الجِديد في السينما!",
+   "arabizi": "Yala neshtery feshar we netfarag 3ala elfelm elgedid fe elcinema!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-708-vamos-telefonar-para-o-vovo-para-lhe-desejar-parab",
+   "pt": "Vamos telefonar para o vovô para lhe desejar parabéns. (yala)",
+   "ar": "يَلا نِتِصِل بِجِدو عَشان نِقولُه كُل سنة وحَضرِتَك طَيِب.",
+   "arabizi": "Yala netessel be gedo 3ashan ne2olo kol sana we 7adretak tayeb.",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-709-vamos-tirar-um-dia-de-folga-amanha-desligar-os-nos",
+   "pt": "Vamos tirar um dia de folga amanhã, desligar os nossos celulares e descansar um pouco! (ta3ala, para homem)",
+   "ar": "تَعالى ناخُد أجازة بُكرة ونِقفِل موبايلنا ونِرَيَح شوية!",
+   "arabizi": "Ta3ala na5od agaza bokra we ne2fel mobaylna we neraya7 shewaya!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-710-vamos-tirar-um-dia-de-folga-amanha-desligar-os-nos",
+   "pt": "Vamos tirar um dia de folga amanhã, desligar os nossos celulares e descansar um pouco! (ta3ali, para mulher)",
+   "ar": "تَعالي ناخُد أجازة بُكرة ونِقفِل موبايلنا ونِرَيَح شوية!",
+   "arabizi": "Ta3ali na5od agaza bokra we ne2fel mobaylna we neraya7 shewaya!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-711-vamos-fazer-uma-festa-na-casa-dos-sogros-no-fim-de",
+   "pt": "Vamos fazer uma festa na casa dos sogros no fim de semana para celebrar o ano novo! (ta3alu, para várias pessoas)",
+   "ar": "تَعالوا نِعمِل حَفلة في بيت حَمايا وحَماتي في الويكند عَشان نِحتَفِل بالسنة الجِديدة!",
+   "arabizi": "Ta3alu ne3mel 7afla fe beit 7amaya we 7amaty fe elweekend 3ashan ne7tafel belsana elgedida!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-712-vamos-comecar-um-negocio-juntos-em-janeiro-mategy",
+   "pt": "Vamos começar um negócio juntos em janeiro. (mategy)",
+   "ar": "ماتيجي نِبدأ بيزنِس (مَشروع) مَعَ بَعض في يَناير.",
+   "arabizi": "Mategy nebda2 business (mashru3) ma3a ba3d fe yanayer.",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-713-vamos-encontrar-o-karim-no-escritorio-as-9-30-mate",
+   "pt": "Vamos encontrar o Karim no escritório às 9:30. (mategy)",
+   "ar": "ماتيجي نِقابِل كَريم في المَكتَب الساعة تِسعة ونُص.",
+   "arabizi": "Mategy ne2abel Karim fe elmaktab elsa3a tes3a we nos.",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-714-vamos-tentar-de-novo-talvez-de-certo-mategy",
+   "pt": "Vamos tentar de novo, talvez dê certo! (mategy)",
+   "ar": "ماتيجي نِحاوِل تاني، يِمكِن تُظبُط!",
+   "arabizi": "Mategy ne7awel tany, yemken tozbot!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-715-vamos-vender-este-carro-e-comprar-outro-em-2027-ma",
+   "pt": "Vamos vender este carro e comprar outro em 2027! (mategy)",
+   "ar": "ماتيجي نِبيع العربية دي ونِشتِري واحدة تانية في 2027!",
+   "arabizi": "Mategy nebi3 el3arabeya di we neshtery wa7da tanya fe 2027!",
+   "src": "aula-103"
+  },
+  {
+   "id": "esc-716-vamos-fazer-pizza-ta3ala-para-homem",
+   "pt": "Vamos fazer pizza! (ta3ala, para homem)",
+   "ar": "تَعالى نِعمِل بيتزا!",
+   "arabizi": "Ta3ala ne3mel pizza!",
+   "src": "Apostila 2 p.45"
+  },
+  {
+   "id": "esc-717-vamos-comprar-um-refrigerante-ta3ali-para-mulher",
+   "pt": "Vamos comprar um refrigerante! (ta3ali, para mulher)",
+   "ar": "تَعالي نِشتِري حاجة ساقعة!",
+   "arabizi": "Ta3ali neshtery 7aga sa23a!",
+   "src": "Apostila 2 p.45"
+  },
+  {
+   "id": "esc-718-vamos-visitar-a-fatima-mategu-para-varias-pessoas",
+   "pt": "Vamos visitar a Fátima! (mategu, para várias pessoas)",
+   "ar": "ماتيجوا نِزور فاطِمة!",
+   "arabizi": "Mategu nezur Fatma!",
+   "src": "Apostila 2 p.45"
+  },
+  {
+   "id": "esc-719-voce-gostaria-de-beber-cha-m",
+   "pt": "Você gostaria de beber chá? (m)",
+   "ar": "تِحِب تِشرَب شاي؟",
+   "arabizi": "Te7eb teshrab shay?",
+   "src": "Apostila 2 p.46"
+  },
+  {
+   "id": "esc-720-sim-gostaria",
+   "pt": "Sim, gostaria.",
+   "ar": "أيوة، أحِب.",
+   "arabizi": "Aywa, a7eb.",
+   "src": "Apostila 2 p.46"
+  },
+  {
+   "id": "esc-721-nao-nao-gostaria",
+   "pt": "Não, não gostaria.",
+   "ar": "لا، ماحِبِش.",
+   "arabizi": "La2, ma7ebesh.",
+   "src": "Apostila 2 p.46"
   }
  ],
  "leitura": [
@@ -20394,6 +20808,80 @@ const BANK = {
      "pt": "Todo mundo gosta de tirar fotos lá.",
      "ar": "كُل الناس بتحب تتصور هِناك.",
      "arabizi": "Kol el nas bet7eb tetsawar henak."
+    }
+   ]
+  },
+  {
+   "id": "lei-47-ahmed-e-mostafa-celulares-apostila2",
+   "title": "Diálogo · Ahmed e Mostafa — موبايلين (Apostila 2 p.43)",
+   "src": "Apostila 2 p.43",
+   "items": [
+    {
+     "pt": "Ahmed: Mostafa, por que você está com dois celulares?",
+     "ar": "أحمَد: مُصطَفى، انتَ ليه مَعاك موبايلين؟",
+     "arabizi": "Ahmed: Mostafa, enta leh ma3ak mobaylein?"
+    },
+    {
+     "pt": "Mostafa: Tem um que funciona e o outro não funciona, mas quero consertá-lo porque eu o uso às vezes.",
+     "ar": "مُصطَفى: فيه واحِد شَغال والتاني مِش شَغال، بَس عايز أصَلَحُه عَشان بَستَخدِمُه ساعات.",
+     "arabizi": "Mostafa: Fih wa7ed sha8al we eltany mesh sha8al, bas 3aeiz assala7o 3ashan basta5demo sa3at."
+    },
+    {
+     "pt": "Você conhece alguém bom que conserte celulares?",
+     "ar": "تِعرَف حَد كويس بيصَلَح موبايلات؟",
+     "arabizi": "Te3raf 7ad kowayes beissala7 mobaylat?"
+    },
+    {
+     "pt": "Ahmed: Sim, tem uma loja pequena ao lado de casa que conserta celulares; o preço deles é bom e eles terminam rápido.",
+     "ar": "أحمَد: آه، فيه مَحَل صُغَيَر جَنب البيت بيصَلَح موبايلات وسِعرُهُم حِلو وبيخَلَصوا بِسُرعة.",
+     "arabizi": "Ahmed: Ah, fih ma7al so8ayar ganb elbeit beissala7 mobaylat we se3rohom 7elw we bei5alasu beisor3a."
+    },
+    {
+     "pt": "Mostafa: Muito bom, vou lá ver a loja daqui a pouco.",
+     "ar": "مُصطَفى: كويس أوي، هَروح وأشوف المَحَل كَمان شوية.",
+     "arabizi": "Mostafa: Kowayes awi, haru7 we ashuf elma7al kaman shewaya."
+    }
+   ]
+  },
+  {
+   "id": "lei-48-ramy-e-a-mae-apostila2",
+   "title": "Diálogo · Ramy e a mãe — حُط اللِعَب في أوضتَك (Apostila 2 p.44)",
+   "src": "Apostila 2 p.44",
+   "items": [
+    {
+     "pt": "A mãe: Ramy, você não pode colocar a comida no chão assim!",
+     "ar": "الأُم: رامي، ماينفَعش تُحُط الأكل عَلى الأرض كِدة!",
+     "arabizi": "El om: Ramy, mayenfa3sh to7ot elakl 3ala elard keda!"
+    },
+    {
+     "pt": "Ramy: Desculpa, mamãe. Vou colocá-la na geladeira agora.",
+     "ar": "رامي: أنا آسِف يا ماما. أنا هَحُطُه في التَلاجة دِلوقتي.",
+     "arabizi": "Ramy: Ana asef ya mama. Ana ha7oto fe eltalaga delua2ty."
+    },
+    {
+     "pt": "A mãe: E coloca o lixo no cesto!",
+     "ar": "الأُم: وحُط الزِبالة في الباسكِت!",
+     "arabizi": "El om: We 7ot elzebala fe elbasket!"
+    },
+    {
+     "pt": "Ramy: Está bem, mamãe. Mais alguma coisa?",
+     "ar": "رامي: حاضِر يا ماما، حاجة تانية؟",
+     "arabizi": "Ramy: 7ader ya mama, 7aga tanya?"
+    },
+    {
+     "pt": "A mãe: Sim, você tem que colocar os brinquedos no seu quarto. Não pode deixar os brinquedos na sala!",
+     "ar": "الأُم: أيوة، لازِم تُحُط اللِعَب في أوضتَك. ماينفَعش تِسيب اللِعَب في الصالة!",
+     "arabizi": "El om: Aywa, lazem to7ot elle3ab fe odtak. Mayenfa3sh tessib elle3ab fe elsala!"
+    },
+    {
+     "pt": "Ramy: Está bem, mamãe, vou colocar os brinquedos no quarto e arrumar a sala também.",
+     "ar": "رامي: حاضِر يا ماما، هَحُط اللِعَب في الأوضة وهَرَوَق الصالة كَمان.",
+     "arabizi": "Ramy: 7ader ya mama, ha7ot elle3ab fe eloda we haraua2 elsala kaman."
+    },
+    {
+     "pt": "A mãe: Muito bem, meu querido.",
+     "ar": "الأُم: شاطِر يا حَبيبي.",
+     "arabizi": "El om: Shater ya 7abiby."
     }
    ]
   }
